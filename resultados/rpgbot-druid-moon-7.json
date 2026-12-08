@@ -989,13 +989,6 @@
     },
     "nivel_absoluto": 0.0,
     "rank_absoluto": "F"
-   },
-   "concentracao": {
-    "f": 0.537,
-    "p_save": 0.65,
-    "acertos": 1.5,
-    "grupo": "front",
-    "forma": false
    }
   },
   "controle+forma": {
@@ -1611,7 +1604,7 @@
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
@@ -1723,8 +1716,8 @@
      }
     },
     "area": {
-     "nivel_eq": 4.0,
-     "rank": "C-",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
       "np": 1.4,
       "p": 1.4
@@ -1809,8 +1802,8 @@
      }
     },
     "area": {
-     "nivel_eq": 4.0,
-     "rank": "C-",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
       "p": 1.4
      }
@@ -1886,11 +1879,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.5,
-     "rank": "D",
+     "nivel_eq": 3.7,
+     "rank": "C-",
      "por_categoria": {
-      "np": 2.5,
-      "p": 2.5
+      "np": 3.7,
+      "p": 3.7
      }
     },
     "defesa": {
@@ -1934,11 +1927,11 @@
      }
     },
     "area": {
-     "nivel_eq": 4.0,
-     "rank": "C-",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
-      "np": 3.2,
-      "p": 3.2
+      "np": 4.2,
+      "p": 4.2
      }
     },
     "suporte": {
@@ -2061,8 +2054,8 @@
      }
     },
     "area": {
-     "nivel_eq": 4.0,
-     "rank": "C-",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
       "np": 1.4,
       "p": 1.4
@@ -2094,21 +2087,16 @@
      }
     },
     {
-     "linha": "area",
+     "linha": "principal+forma",
      "categoria": "p",
      "peso": 2,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 0.5,
-       "3": 1,
-       "4": 1
+       "1": 0.5
       },
       "forma_selvagem": 1
-     },
-     "extras": [
-      "principal+forma"
-     ]
+     }
     },
     {
      "linha": "principal+forma",
@@ -2139,16 +2127,17 @@
     "espacos": {
      "1": 2.0,
      "2": 3,
-     "3": 2
+     "3": 3,
+     "4": 1
     }
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.1,
-     "rank": "D",
+     "nivel_eq": 3.7,
+     "rank": "C-",
      "por_categoria": {
-      "np": 2.5,
-      "p": 1.9
+      "np": 3.7,
+      "p": 3.7
      }
     },
     "defesa": {
@@ -2192,10 +2181,10 @@
      }
     },
     "area": {
-     "nivel_eq": 4.0,
-     "rank": "C-",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
-      "np": 3.2,
+      "np": 4.2,
       "p": 4.2
      }
     },
@@ -2322,8 +2311,8 @@
      }
     },
     "area": {
-     "nivel_eq": 4.0,
-     "rank": "C-",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
       "np": 3.2,
       "p": 3.4
@@ -2340,7 +2329,7 @@
    }
   }
  },
- "segundos": 4.0,
+ "segundos": 9.0,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -2824,8 +2813,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.acertos_por_round": {
    "front": 1.5,
    "meio": 0.8,
@@ -2846,70 +2844,70 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "7efdc3ce9731",
+  "_planos": "7928e949ac10",
   "principal": {
    "dano": "8737e4d8e530",
    "defesa": "916ee92e731e",
-   "saves": "fe7d3fa508df",
-   "area": "95e35b714caa",
-   "suporte": "9a8e3b2be428",
-   "controle": "49669aa5c9ef"
+   "saves": "ff600435ebf6",
+   "area": "ba861a300614",
+   "suporte": "66c3ceb33e35",
+   "controle": "a7f779bfff50"
   },
   "controle": {
    "dano": "730e67af7154",
    "defesa": "916ee92e731e",
-   "saves": "fe7d3fa508df",
-   "area": "a2855aa68d80",
-   "suporte": "9a8e3b2be428",
-   "controle": "367f8b375de8"
+   "saves": "ff600435ebf6",
+   "area": "67d7defd6b43",
+   "suporte": "66c3ceb33e35",
+   "controle": "ae9b143216fa"
   },
   "controle-barato": {
    "dano": "730e67af7154",
    "defesa": "916ee92e731e",
-   "saves": "fe7d3fa508df",
-   "area": "a2855aa68d80",
-   "suporte": "9a8e3b2be428",
-   "controle": "c058df6ce53c"
+   "saves": "ff600435ebf6",
+   "area": "67d7defd6b43",
+   "suporte": "66c3ceb33e35",
+   "controle": "6ea49a75972e"
   },
   "area": {
    "dano": "154e8960fc40",
    "defesa": "916ee92e731e",
-   "saves": "fe7d3fa508df",
-   "area": "a2229c088f3d",
-   "suporte": "9a8e3b2be428",
-   "controle": "a5a85909feb3"
+   "saves": "ff600435ebf6",
+   "area": "e4d5a761b320",
+   "suporte": "66c3ceb33e35",
+   "controle": "e02defd7986a"
   },
   "principal+forma": {
    "dano": "7db771771dac",
    "defesa": "54f308f0c35c",
-   "saves": "5d42ae7f963d",
-   "area": "becfa2185946",
-   "suporte": "9a8e3b2be428",
-   "controle": "9a878049053e"
+   "saves": "4230ab4ae550",
+   "area": "6a0ac13ce777",
+   "suporte": "66c3ceb33e35",
+   "controle": "26c2c1b16847"
   },
   "controle+forma": {
    "dano": "83aa84bebca9",
    "defesa": "54f308f0c35c",
-   "saves": "5d42ae7f963d",
-   "area": "484997bcb71d",
-   "suporte": "9a8e3b2be428",
-   "controle": "a4d3a2792288"
+   "saves": "4230ab4ae550",
+   "area": "c64e6710f2aa",
+   "suporte": "66c3ceb33e35",
+   "controle": "21768ebc6895"
   },
   "controle-barato+forma": {
    "dano": "83aa84bebca9",
    "defesa": "54f308f0c35c",
-   "saves": "5d42ae7f963d",
-   "area": "484997bcb71d",
-   "suporte": "9a8e3b2be428",
-   "controle": "30b70b2392c6"
+   "saves": "4230ab4ae550",
+   "area": "c64e6710f2aa",
+   "suporte": "66c3ceb33e35",
+   "controle": "f3c25fd98a1a"
   },
   "area+forma": {
    "dano": "83aa84bebca9",
    "defesa": "54f308f0c35c",
-   "saves": "5d42ae7f963d",
-   "area": "adc60ea6da75",
-   "suporte": "9a8e3b2be428",
-   "controle": "092ded3ea9b8"
+   "saves": "4230ab4ae550",
+   "area": "3d2bd24ede77",
+   "suporte": "66c3ceb33e35",
+   "controle": "4b00e6d1b493"
   }
  }
 }

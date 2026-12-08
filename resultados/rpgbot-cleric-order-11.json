@@ -866,13 +866,6 @@
     },
     "nivel_absoluto": 4.19,
     "rank_absoluto": "C"
-   },
-   "concentracao": {
-    "f": 0.723,
-    "p_save": 0.7,
-    "acertos": 0.8,
-    "grupo": "meio",
-    "forma": false
    }
   },
   "arma-espiritual": {
@@ -1071,13 +1064,6 @@
     },
     "nivel_absoluto": 4.27,
     "rank_absoluto": "C"
-   },
-   "concentracao": {
-    "f": 0.723,
-    "p_save": 0.7,
-    "acertos": 0.8,
-    "grupo": "meio",
-    "forma": false
    }
   },
   "bless+arma": {
@@ -1742,7 +1728,7 @@
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
@@ -1867,11 +1853,11 @@
      }
     },
     "suporte": {
-     "nivel_eq": 9.0,
+     "nivel_eq": 9.7,
      "rank": "B+",
      "por_categoria": {
-      "np": 8.6,
-      "p": 9.2
+      "np": 9.0,
+      "p": 10.1
      }
     }
    }
@@ -1957,10 +1943,10 @@
      }
     },
     "suporte": {
-     "nivel_eq": 9.2,
-     "rank": "B+",
+     "nivel_eq": 10.1,
+     "rank": "A-",
      "por_categoria": {
-      "p": 9.2
+      "p": 10.1
      }
     }
    }
@@ -2029,11 +2015,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 6.7,
-     "rank": "B-",
+     "nivel_eq": 7.0,
+     "rank": "B",
      "por_categoria": {
-      "np": 6.0,
-      "p": 7.1
+      "np": 6.4,
+      "p": 7.3
      }
     },
     "defesa": {
@@ -2080,7 +2066,7 @@
      "nivel_eq": 8.6,
      "rank": "B+",
      "por_categoria": {
-      "np": 4.5,
+      "np": 4.6,
       "p": 6.6
      }
     },
@@ -2227,37 +2213,37 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "bless+arma",
+     "linha": "arma-espiritual",
      "categoria": "np",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1.5,
+       "1": 0.5,
        "2": 1
       }
      }
     },
     {
-     "linha": "bless+arma",
+     "linha": "arma-espiritual",
      "categoria": "p",
      "peso": 2,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1.5,
+       "1": 0.5,
        "2": 1
       }
      }
     },
     {
-     "linha": "bless+arma",
+     "linha": "arma-espiritual",
      "categoria": "np",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1.5,
+       "1": 0.5,
        "2": 1
       }
      }
@@ -2278,7 +2264,8 @@
    ],
    "sobra": {
     "espacos": {
-     "3": 1.0,
+     "1": 2.0,
+     "3": 2,
      "4": 3,
      "5": 2
     },
@@ -2286,11 +2273,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 6.1,
-     "rank": "B-",
+     "nivel_eq": 7.0,
+     "rank": "B",
      "por_categoria": {
-      "np": 4.9,
-      "p": 6.6
+      "np": 6.4,
+      "p": 7.3
      }
     },
     "defesa": {
@@ -2326,27 +2313,27 @@
      }
     },
     "corpo": {
-     "nivel_eq": 15.0,
+     "nivel_eq": 14.6,
      "rank": "A+",
      "por_categoria": {
-      "np": 15.4,
-      "p": 14.8
+      "np": 14.8,
+      "p": 14.5
      }
     },
     "area": {
      "nivel_eq": 8.6,
      "rank": "B+",
      "por_categoria": {
-      "np": 4.5,
+      "np": 4.6,
       "p": 6.6
      }
     },
     "suporte": {
-     "nivel_eq": 6.0,
-     "rank": "B-",
+     "nivel_eq": 2.1,
+     "rank": "D",
      "por_categoria": {
-      "np": 8.0,
-      "p": 5.0
+      "np": 2.1,
+      "p": 2.1
      }
     }
    }
@@ -2474,17 +2461,17 @@
      }
     },
     "suporte": {
-     "nivel_eq": 9.0,
+     "nivel_eq": 9.7,
      "rank": "B+",
      "por_categoria": {
-      "np": 8.6,
-      "p": 9.2
+      "np": 9.0,
+      "p": 10.1
      }
     }
    }
   }
  },
- "segundos": 3.3,
+ "segundos": 6.9,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -2968,8 +2955,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.acertos_por_round": {
    "front": 1.5,
    "meio": 0.8,
@@ -2990,70 +2986,70 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "fc6327810372",
+  "_planos": "e3dff13658cf",
   "principal": {
    "dano": "cca4bc482db3",
    "defesa": "bf9a99b82b6d",
-   "saves": "8da56c8cd7da",
-   "area": "f06c39e176f6",
-   "suporte": "d03fc119cdac",
-   "controle": "3fc629f8056f"
+   "saves": "c4778feb6f4c",
+   "area": "dad18989c13f",
+   "suporte": "6fc99c4d951f",
+   "controle": "3074c6bfad46"
   },
   "controle": {
    "dano": "f14f448dd26c",
    "defesa": "bf9a99b82b6d",
-   "saves": "8da56c8cd7da",
-   "area": "a8d281914e58",
-   "suporte": "d03fc119cdac",
-   "controle": "1a9ce3d1f5d5"
+   "saves": "c4778feb6f4c",
+   "area": "7bbcd9cf339c",
+   "suporte": "6fc99c4d951f",
+   "controle": "400c75af3747"
   },
   "bless": {
    "dano": "f14f448dd26c",
    "defesa": "bf9a99b82b6d",
-   "saves": "8da56c8cd7da",
-   "area": "a8d281914e58",
-   "suporte": "eed8b084cc33",
-   "controle": "1a0f21e99495"
+   "saves": "c4778feb6f4c",
+   "area": "7bbcd9cf339c",
+   "suporte": "fc991829166f",
+   "controle": "ff9054097ddf"
   },
   "voz": {
    "dano": "cca4bc482db3",
    "defesa": "bf9a99b82b6d",
-   "saves": "8da56c8cd7da",
-   "area": "f06c39e176f6",
-   "suporte": "f0a9aa2d9fb7",
-   "controle": "3fc629f8056f"
+   "saves": "c4778feb6f4c",
+   "area": "dad18989c13f",
+   "suporte": "ad8fceaab62b",
+   "controle": "3074c6bfad46"
   },
   "arma-espiritual": {
    "dano": "f7a39e1acf09",
    "defesa": "bf9a99b82b6d",
-   "saves": "8da56c8cd7da",
-   "area": "b9d40a1a9cf7",
-   "suporte": "d03fc119cdac",
-   "controle": "68827eafb2eb"
+   "saves": "c4778feb6f4c",
+   "area": "cf26721a7616",
+   "suporte": "6fc99c4d951f",
+   "controle": "6c7dd8afe44a"
   },
   "bless+arma": {
    "dano": "8077cd448ba1",
    "defesa": "bf9a99b82b6d",
-   "saves": "8da56c8cd7da",
-   "area": "e6f2dde4993c",
-   "suporte": "eed8b084cc33",
-   "controle": "18b70b7580ce"
+   "saves": "c4778feb6f4c",
+   "area": "2beb41e7ee3d",
+   "suporte": "fc991829166f",
+   "controle": "9dfbaba4584b"
   },
   "guardioes": {
    "dano": "8bb2317e0a22",
    "defesa": "bf9a99b82b6d",
-   "saves": "8da56c8cd7da",
-   "area": "c0f391888e18",
-   "suporte": "d03fc119cdac",
-   "controle": "6fd3dd62ca4b"
+   "saves": "c4778feb6f4c",
+   "area": "e3eea70de4cf",
+   "suporte": "6fc99c4d951f",
+   "controle": "82572de99397"
   },
   "guardioes-arma": {
    "dano": "ea2b47c7de21",
    "defesa": "bf9a99b82b6d",
-   "saves": "8da56c8cd7da",
-   "area": "e48da524552e",
-   "suporte": "d03fc119cdac",
-   "controle": "48e5a2052096"
+   "saves": "c4778feb6f4c",
+   "area": "12f217f16984",
+   "suporte": "6fc99c4d951f",
+   "controle": "21366e9fef89"
   }
  }
 }

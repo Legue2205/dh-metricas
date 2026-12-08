@@ -4,7 +4,7 @@
  "grupo": "Chassi",
  "nivel": 7,
  "build": "Fighter (Psi Warrior), atirador de arco longo, couro batido/meia-armadura, Archery; sem feat",
- "impressao": "773fb1930b",
+ "impressao": "1f4430f11e",
  "versao": "0.9.0",
  "modo": "completo",
  "linhas": {
@@ -466,9 +466,199 @@
     "nivel_absoluto": 1.12,
     "rank_absoluto": "D"
    }
+  },
+  "campo-protetor": {
+   "hipotese": "dados psiônicos da luta no Protective Field (reação), sem Psionic Strike",
+   "principal": [],
+   "dano": {
+    "dpr": {
+     "CA 11": 18.5,
+     "CA 12": 18.5,
+     "CA 15": 15.7,
+     "CA 16": 14.7,
+     "CA 18": 12.8,
+     "CA 20": 10.9,
+     "CA 22": 9.0,
+     "CA 24": 7.1,
+     "CA 25": 6.2
+    },
+    "nivel_eq": 4.1,
+    "rank": "C",
+    "perfil": "Equilibrado",
+    "nivel_bruta": 4.1,
+    "nivel_precisa": 4.1,
+    "medido": false
+   },
+   "defesa": {
+    "pv_efetivo": 73.25,
+    "ca": 17,
+    "blindagem": 5.54,
+    "durabilidade": 3.95,
+    "nivel_blindagem": 5.6,
+    "nivel_durabilidade": 5.8,
+    "nivel_eq": 5.8,
+    "rank": "C+",
+    "perfil": "Equilibrado",
+    "reacoes_usadas": []
+   },
+   "saves": {
+    "resiliencia": {
+     "nivel_eq": 7.75,
+     "rank": "B",
+     "turnos_livres": [
+      3.76,
+      3.62,
+      3.55,
+      2.56,
+      2.11,
+      2.05,
+      2.23,
+      1.99,
+      1.55,
+      1.27
+     ]
+    },
+    "vontade": {
+     "nivel_eq": 2.77,
+     "rank": "D",
+     "turnos_livres": [
+      2.9,
+      1.36,
+      1.0,
+      1.01,
+      0.81,
+      0.55,
+      0.88,
+      0.68,
+      0.83,
+      1.04
+     ]
+    }
+   },
+   "area": {
+    "nivel_eq": 4.3,
+    "rank": "C",
+    "rounds": {
+     "1": 2.35,
+     "2": 2.83,
+     "3": 2.83,
+     "4": 3.84,
+     "5": 3.6,
+     "6": 3.6,
+     "7": 3.6,
+     "8": 4.67,
+     "9": 4.48,
+     "10": 4.48,
+     "11": 4.65,
+     "12": 4.65,
+     "13": 5.4,
+     "14": 5.4,
+     "15": 5.4,
+     "16": 5.4,
+     "17": 5.84,
+     "18": 5.84,
+     "19": 5.99,
+     "20": 5.78
+    },
+    "usos": 0,
+    "antigo": null,
+    "melhor": "dano de alvo único",
+    "areas": []
+   },
+   "suporte": {
+    "ofensivo": 0,
+    "defensivo": 2.06,
+    "total": 2.06,
+    "nivel_ofensivo": 0.0,
+    "nivel_defensivo": 4.0,
+    "nivel_eq": 0.4,
+    "rank": "F",
+    "perfil": "Protetor",
+    "fonte_principal": "Protective Field (reduz o dano de um aliado)",
+    "fontes": [
+     {
+      "nome": "Protective Field (reduz o dano de um aliado)",
+      "lado": "def",
+      "valor": 2.06
+     }
+    ]
+   },
+   "orcamento": {
+    "reacao": [
+     {
+      "uso": "Protective Field",
+      "fracao": 0.5,
+      "eixos": [
+       "suporte"
+      ]
+     }
+    ],
+    "acao_bonus": [],
+    "concentracao": [],
+    "reacao_livre": 0.5,
+    "espacos_por_eixo": {},
+    "outros": {}
+   },
+   "controle": {
+    "nivel_eq": 0.94,
+    "rank": "E",
+    "nivel_campo": 0.15,
+    "rank_campo": "F",
+    "nivel_controle": 0.0,
+    "nivel_atencao": 0.47,
+    "rank_atencao": "F",
+    "vidas_total": 0.143,
+    "vidas_campo": 0.026,
+    "vidas_atencao": 0.087,
+    "corpo": {
+     "T": 0.087,
+     "S": 0.278,
+     "P": -0.191,
+     "chave": "T0S+P-",
+     "perfil": "Redirecionador"
+    },
+    "nivel_corpo": 7.0,
+    "rank_corpo": "B",
+    "corpo_busca": [
+     [
+      7,
+      0.087
+     ]
+    ],
+    "por_tipo": {
+     "Minions + minibosses": 0.89,
+     "Party de elite": 2.08,
+     "Horda + chefe": 0.62,
+     "Horda": 0.6,
+     "Dupla": 0.64,
+     "Chefe sozinho": 0.74
+    },
+    "negacao_por_fonte": {
+     "Minions + minibosses": {
+      "Corpo (ameaça)": 0.0135
+     },
+     "Party de elite": {
+      "Corpo (ameaça)": 0.0079
+     },
+     "Horda + chefe": {
+      "Corpo (ameaça)": 0.0078
+     },
+     "Horda": {
+      "Corpo (ameaça)": 0.0178
+     },
+     "Dupla": {
+      "Corpo (ameaça)": 0.0081
+     },
+     "Chefe sozinho": {
+      "Corpo (ameaça)": 0.0097
+     }
+    },
+    "nivel_absoluto": 0.84,
+    "rank_absoluto": "E"
+   }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
@@ -855,7 +1045,7 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "principal",
+     "linha": "campo-protetor",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -874,7 +1064,7 @@
      }
     },
     {
-     "linha": "principal",
+     "linha": "campo-protetor",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -898,10 +1088,10 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 5.5,
+     "nivel_eq": 5.3,
      "rank": "C+",
      "por_categoria": {
-      "np": 4.7,
+      "np": 4.1,
       "p": 5.9
      }
     },
@@ -930,10 +1120,10 @@
      }
     },
     "campo": {
-     "nivel_eq": 0.4,
+     "nivel_eq": 0.3,
      "rank": "F",
      "por_categoria": {
-      "np": 0.4,
+      "np": 0.0,
       "p": 0.4
      }
     },
@@ -951,6 +1141,14 @@
      "por_categoria": {
       "np": 4.3,
       "p": 4.6
+     }
+    },
+    "suporte": {
+     "nivel_eq": 0.1,
+     "rank": "F",
+     "por_categoria": {
+      "np": 0.4,
+      "p": 0.0
      }
     }
    }
@@ -959,7 +1157,7 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "principal",
+     "linha": "campo-protetor",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -968,17 +1166,16 @@
      }
     },
     {
-     "linha": "surge",
+     "linha": "campo-protetor",
      "categoria": "p",
      "peso": 2,
      "nota": "",
      "gasto": {
-      "espacos": {},
-      "action_surge": 1
+      "espacos": {}
      }
     },
     {
-     "linha": "principal",
+     "linha": "campo-protetor",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -987,26 +1184,26 @@
      }
     },
     {
-     "linha": "surge",
+     "linha": "campo-protetor",
      "categoria": "p",
      "peso": 2,
      "nota": "",
      "gasto": {
-      "espacos": {},
-      "action_surge": 1
+      "espacos": {}
      }
     }
    ],
    "sobra": {
-    "espacos": {}
+    "espacos": {},
+    "action_surge": 1
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 5.5,
-     "rank": "C+",
+     "nivel_eq": 4.1,
+     "rank": "C",
      "por_categoria": {
-      "np": 4.7,
-      "p": 5.9
+      "np": 4.1,
+      "p": 4.1
      }
     },
     "defesa": {
@@ -1034,11 +1231,11 @@
      }
     },
     "campo": {
-     "nivel_eq": 0.4,
+     "nivel_eq": 0.0,
      "rank": "F",
      "por_categoria": {
-      "np": 0.4,
-      "p": 0.4
+      "np": 0.0,
+      "p": 0.0
      }
     },
     "corpo": {
@@ -1054,13 +1251,21 @@
      "rank": "C",
      "por_categoria": {
       "np": 4.3,
-      "p": 4.6
+      "p": 4.3
+     }
+    },
+    "suporte": {
+     "nivel_eq": 0.4,
+     "rank": "F",
+     "por_categoria": {
+      "np": 0.4,
+      "p": 0.4
      }
     }
    }
   }
  },
- "segundos": 0.5,
+ "segundos": 5.5,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -1543,6 +1748,47 @@
   "planos.magias_por_luta": {
    "utilidade": 0.2
   },
+  "suporte.dado_multiuso.decaimento": 0.75,
+  "suporte.dado_multiuso.fator_acao_bonus": 0.85,
+  "suporte.dado_multiuso.reuso_max": 2,
+  "suporte.h.ACERTO": 0.65,
+  "suporte.h.ACERTOS_INIM_ROUND": 4,
+  "suporte.h.ACESSO_ACAO": 0.8,
+  "suporte.h.ACESSO_TOQUE": 0.6,
+  "suporte.h.ALIADOS": 3,
+  "suporte.h.ATIVO": 0.875,
+  "suporte.h.CUSTO_SAVE": 1,
+  "suporte.h.EF_CURA": 0.9,
+  "suporte.h.EF_PVT": 0.75,
+  "suporte.h.ESCOLHA": 2.0,
+  "suporte.h.F_AURA": 0.67,
+  "suporte.h.F_SAVE": 0.25,
+  "suporte.h.PARCELA_FRENTE": 0.35,
+  "suporte.h.P_ACERTO_INIM": 0.6,
+  "suporte.h.P_CAIDO": 0.5,
+  "suporte.h.TURNOS_CONDICAO": 1.5,
+  "suporte.h.TURNOS_LEVANTAR": 1.0,
+  "suporte.lutas_dia": 4,
+  "suporte.lutas_por_descanso_curto": 2,
+  "suporte.mix_dado_multiuso": {
+   "dano": 0.3,
+   "acerto": 0.25,
+   "ca": 0.2,
+   "save_dano": 0.15,
+   "save_critico": 0.07,
+   "counterspell": 0.03
+  },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
+  "suporte.padroes.resgate_p_evento": 0.2,
+  "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.ativa": 1,
   "moeda.ca_ref_base": 14,
   "moeda.ca_ref_niveis_por_ponto": 4,
@@ -1557,20 +1803,28 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "1cebd21d7edc",
+  "_planos": "bb2cbc2277b8",
   "principal": {
    "dano": "eb80b5db7de3",
    "defesa": "f2ee16310fa0",
-   "saves": "00d774509be2",
-   "area": "5758cb853ebe",
-   "controle": "d2b9d6e14547"
+   "saves": "5be09e8ad16d",
+   "area": "fdb72d273f6f",
+   "controle": "cc16cda920bf"
   },
   "surge": {
    "dano": "0129d3997ef6",
    "defesa": "f2ee16310fa0",
-   "saves": "00d774509be2",
-   "area": "3cf2fe26abd8",
-   "controle": "6b70e132ae5a"
+   "saves": "5be09e8ad16d",
+   "area": "0b33f0745520",
+   "controle": "cb95a143c58c"
+  },
+  "campo-protetor": {
+   "dano": "a45749994bb9",
+   "defesa": "6f2f054a0054",
+   "saves": "3fe58e683869",
+   "area": "63674edea7b8",
+   "suporte": "7a460239c7a4",
+   "controle": "4950f21c479e"
   }
  }
 }

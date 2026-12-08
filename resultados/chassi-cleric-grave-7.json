@@ -4,7 +4,7 @@
  "grupo": "Chassi",
  "nivel": 7,
  "build": "Cleric (Grave), meia, meia-armadura + escudo; Toll the Dead; sem feat",
- "impressao": "53672178fa",
+ "impressao": "007a2a00b5",
  "versao": "0.9.0",
  "modo": "completo",
  "linhas": {
@@ -603,13 +603,6 @@
     },
     "nivel_absoluto": 1.84,
     "rank_absoluto": "D"
-   },
-   "concentracao": {
-    "f": 0.659,
-    "p_save": 0.6,
-    "acertos": 0.8,
-    "grupo": "meio",
-    "forma": false
    }
   },
   "guardioes": {
@@ -1435,13 +1428,198 @@
     },
     "nivel_absoluto": 2.01,
     "rank_absoluto": "D"
+   }
+  },
+  "punho-barato": {
+   "hipotese": "Path to the Grave e Inflict Wounds (3º) no round seguinte",
+   "principal": [],
+   "dano": {
+    "dpr": {
+     "CA 11": 17.7,
+     "CA 12": 17.1,
+     "CA 15": 14.2,
+     "CA 16": 13.0,
+     "CA 18": 10.7,
+     "CA 20": 8.6,
+     "CA 22": 6.5,
+     "CA 24": 4.5,
+     "CA 25": 3.5
+    },
+    "nivel_eq": 3.7,
+    "rank": "C-",
+    "perfil": "Equilibrado",
+    "nivel_bruta": 3.7,
+    "nivel_precisa": 3.7,
+    "medido": false
    },
-   "concentracao": {
-    "f": 0.504,
-    "p_save": 0.6,
-    "acertos": 1.5,
-    "grupo": "front",
-    "forma": false
+   "defesa": {
+    "pv_efetivo": 45,
+    "ca": 19,
+    "blindagem": 5.0,
+    "durabilidade": 3.17,
+    "nivel_blindagem": 4.9,
+    "nivel_durabilidade": 4.5,
+    "nivel_eq": 4.9,
+    "rank": "C",
+    "perfil": "Equilibrado",
+    "reacoes_usadas": [
+     "anula_critico"
+    ]
+   },
+   "saves": {
+    "resiliencia": {
+     "nivel_eq": 4.3,
+     "rank": "C",
+     "turnos_livres": [
+      3.67,
+      3.43,
+      3.33,
+      1.41,
+      1.3,
+      1.27,
+      1.18,
+      0.97,
+      0.74,
+      0.51
+     ]
+    },
+    "vontade": {
+     "nivel_eq": 8.4,
+     "rank": "B+",
+     "turnos_livres": [
+      3.61,
+      2.21,
+      1.66,
+      1.93,
+      1.67,
+      1.11,
+      1.46,
+      1.06,
+      1.3,
+      0.94
+     ]
+    }
+   },
+   "area": {
+    "nivel_eq": 4.2,
+    "rank": "C",
+    "rounds": {
+     "1": 2.35,
+     "2": 2.83,
+     "3": 2.83,
+     "4": 3.84,
+     "5": 3.71,
+     "6": 3.71,
+     "7": 3.71,
+     "8": 4.75,
+     "9": 4.55,
+     "10": 4.55,
+     "11": 4.76,
+     "12": 4.76,
+     "13": 5.47,
+     "14": 5.47,
+     "15": 5.47,
+     "16": 5.47,
+     "17": 5.87,
+     "18": 5.87,
+     "19": 6.0,
+     "20": 5.82
+    },
+    "usos": 0,
+    "antigo": null,
+    "melhor": "dano de alvo único",
+    "areas": []
+   },
+   "suporte": {
+    "ofensivo": 0,
+    "defensivo": 4.15,
+    "total": 4.15,
+    "nivel_ofensivo": 0.0,
+    "nivel_defensivo": 4.9,
+    "nivel_eq": 0.8,
+    "rank": "E",
+    "perfil": "Protetor",
+    "fonte_principal": "Healing Word (levanta um caído)",
+    "fontes": [
+     {
+      "nome": "Healing Word (levanta um caído)",
+      "lado": "def",
+      "valor": 4.15
+     }
+    ]
+   },
+   "orcamento": {
+    "reacao": [
+     {
+      "uso": "Sentinel at Death's Door",
+      "fracao": 0.25,
+      "eixos": [
+       "defesa"
+      ]
+     }
+    ],
+    "acao_bonus": [],
+    "concentracao": [],
+    "reacao_livre": 0.75,
+    "espacos_por_eixo": {},
+    "outros": {}
+   },
+   "controle": {
+    "nivel_eq": 2.53,
+    "rank": "D",
+    "nivel_campo": 0.1,
+    "rank_campo": "F",
+    "nivel_controle": 0.0,
+    "nivel_atencao": 0.0,
+    "rank_atencao": "F",
+    "vidas_total": 0.333,
+    "vidas_campo": 0.018,
+    "vidas_atencao": -0.03,
+    "corpo": {
+     "T": -0.03,
+     "S": -0.018,
+     "P": -0.011,
+     "chave": "T0S0P0",
+     "perfil": "Neutro"
+    },
+    "nivel_corpo": 7.0,
+    "rank_corpo": "B",
+    "corpo_busca": [
+     [
+      7,
+      -0.03
+     ]
+    ],
+    "por_tipo": {
+     "Minions + minibosses": 2.33,
+     "Party de elite": 2.94,
+     "Horda + chefe": 2.5,
+     "Horda": 2.34,
+     "Dupla": 2.74,
+     "Chefe sozinho": 2.52
+    },
+    "negacao_por_fonte": {
+     "Minions + minibosses": {
+      "Corpo (ameaça)": 0.0101
+     },
+     "Party de elite": {
+      "Corpo (ameaça)": 0.0058
+     },
+     "Horda + chefe": {
+      "Corpo (ameaça)": 0.0062
+     },
+     "Horda": {
+      "Corpo (ameaça)": 0.0132
+     },
+     "Dupla": {
+      "Corpo (ameaça)": 0.0057
+     },
+     "Chefe sozinho": {
+      "Corpo (ameaça)": 0.006
+     }
+    },
+    "nivel_absoluto": 2.07,
+    "rank_absoluto": "D"
    }
   },
   "bless+arma": {
@@ -1840,17 +2018,202 @@
     },
     "nivel_absoluto": 2.12,
     "rank_absoluto": "D"
+   }
+  },
+  "punho-barato+arma": {
+   "hipotese": "Path to the Grave e Inflict Wounds (3º) no round seguinte + Spiritual Weapon (ação bônus, do round 2 em diante)",
+   "principal": [],
+   "dano": {
+    "dpr": {
+     "CA 11": 23.3,
+     "CA 12": 22.3,
+     "CA 15": 18.5,
+     "CA 16": 17.0,
+     "CA 18": 14.0,
+     "CA 20": 11.3,
+     "CA 22": 8.6,
+     "CA 24": 6.0,
+     "CA 25": 4.6
+    },
+    "nivel_eq": 4.7,
+    "rank": "C",
+    "perfil": "Equilibrado",
+    "nivel_bruta": 4.7,
+    "nivel_precisa": 4.7,
+    "medido": false
    },
-   "concentracao": {
-    "f": 0.504,
-    "p_save": 0.6,
-    "acertos": 1.5,
-    "grupo": "front",
-    "forma": false
+   "defesa": {
+    "pv_efetivo": 45,
+    "ca": 19,
+    "blindagem": 5.0,
+    "durabilidade": 3.17,
+    "nivel_blindagem": 4.9,
+    "nivel_durabilidade": 4.5,
+    "nivel_eq": 4.9,
+    "rank": "C",
+    "perfil": "Equilibrado",
+    "reacoes_usadas": [
+     "anula_critico"
+    ]
+   },
+   "saves": {
+    "resiliencia": {
+     "nivel_eq": 4.3,
+     "rank": "C",
+     "turnos_livres": [
+      3.67,
+      3.43,
+      3.33,
+      1.41,
+      1.3,
+      1.27,
+      1.18,
+      0.97,
+      0.74,
+      0.51
+     ]
+    },
+    "vontade": {
+     "nivel_eq": 8.4,
+     "rank": "B+",
+     "turnos_livres": [
+      3.61,
+      2.21,
+      1.66,
+      1.93,
+      1.67,
+      1.11,
+      1.46,
+      1.06,
+      1.3,
+      0.94
+     ]
+    }
+   },
+   "area": {
+    "nivel_eq": 4.3,
+    "rank": "C",
+    "rounds": {
+     "1": 2.35,
+     "2": 2.83,
+     "3": 2.83,
+     "4": 3.83,
+     "5": 3.45,
+     "6": 3.45,
+     "7": 3.45,
+     "8": 4.43,
+     "9": 4.26,
+     "10": 4.26,
+     "11": 4.47,
+     "12": 4.47,
+     "13": 5.21,
+     "14": 5.21,
+     "15": 5.21,
+     "16": 5.21,
+     "17": 5.73,
+     "18": 5.73,
+     "19": 5.99,
+     "20": 5.7
+    },
+    "usos": 0,
+    "antigo": null,
+    "melhor": "dano de alvo único",
+    "areas": []
+   },
+   "suporte": {
+    "ofensivo": 0,
+    "defensivo": 4.15,
+    "total": 4.15,
+    "nivel_ofensivo": 0.0,
+    "nivel_defensivo": 4.9,
+    "nivel_eq": 0.8,
+    "rank": "E",
+    "perfil": "Protetor",
+    "fonte_principal": "Healing Word (levanta um caído)",
+    "fontes": [
+     {
+      "nome": "Healing Word (levanta um caído)",
+      "lado": "def",
+      "valor": 4.15
+     }
+    ]
+   },
+   "orcamento": {
+    "reacao": [
+     {
+      "uso": "Sentinel at Death's Door",
+      "fracao": 0.25,
+      "eixos": [
+       "defesa"
+      ]
+     }
+    ],
+    "acao_bonus": [],
+    "concentracao": [],
+    "reacao_livre": 0.75,
+    "espacos_por_eixo": {},
+    "outros": {}
+   },
+   "controle": {
+    "nivel_eq": 2.47,
+    "rank": "D",
+    "nivel_campo": 0.1,
+    "rank_campo": "F",
+    "nivel_controle": 0.0,
+    "nivel_atencao": 0.0,
+    "rank_atencao": "F",
+    "vidas_total": 0.318,
+    "vidas_campo": 0.018,
+    "vidas_atencao": -0.045,
+    "corpo": {
+     "T": -0.045,
+     "S": -0.128,
+     "P": 0.083,
+     "chave": "T0S-P+",
+     "perfil": "Taunt"
+    },
+    "nivel_corpo": 7.0,
+    "rank_corpo": "B",
+    "corpo_busca": [
+     [
+      7,
+      -0.045
+     ]
+    ],
+    "por_tipo": {
+     "Minions + minibosses": 2.28,
+     "Party de elite": 2.87,
+     "Horda + chefe": 2.46,
+     "Horda": 2.3,
+     "Dupla": 2.69,
+     "Chefe sozinho": 2.47
+    },
+    "negacao_por_fonte": {
+     "Minions + minibosses": {
+      "Corpo (ameaça)": 0.0101
+     },
+     "Party de elite": {
+      "Corpo (ameaça)": 0.0058
+     },
+     "Horda + chefe": {
+      "Corpo (ameaça)": 0.0062
+     },
+     "Horda": {
+      "Corpo (ameaça)": 0.0132
+     },
+     "Dupla": {
+      "Corpo (ameaça)": 0.0057
+     },
+     "Chefe sozinho": {
+      "Corpo (ameaça)": 0.006
+     }
+    },
+    "nivel_absoluto": 2.14,
+    "rank_absoluto": "D"
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
@@ -1876,11 +2239,13 @@
       "espacos": {
        "1": 0.5,
        "2": 1,
+       "3": 1,
        "4": 1
-      }
+      },
+      "canal": 1
      },
      "extras": [
-      "arma-espiritual"
+      "punho-barato+arma"
      ]
     },
     {
@@ -1909,18 +2274,16 @@
     }
    ],
    "sobra": {
-    "espacos": {
-     "3": 1.0
-    },
+    "espacos": {},
     "canal": 2
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.5,
-     "rank": "D",
+     "nivel_eq": 3.0,
+     "rank": "C-",
      "por_categoria": {
       "np": 2.4,
-      "p": 2.5
+      "p": 3.3
      }
     },
     "defesa": {
@@ -1968,7 +2331,7 @@
      "rank": "C+",
      "por_categoria": {
       "np": 3.7,
-      "p": 3.7
+      "p": 4.0
      }
     },
     "suporte": {
@@ -1993,11 +2356,13 @@
       "espacos": {
        "1": 0.5,
        "2": 1,
+       "3": 1,
        "4": 1
-      }
+      },
+      "canal": 1
      },
      "extras": [
-      "arma-espiritual"
+      "punho-barato+arma"
      ]
     }
    ],
@@ -2005,16 +2370,16 @@
     "espacos": {
      "1": 3.5,
      "2": 2,
-     "3": 3
+     "3": 2
     },
-    "canal": 2
+    "canal": 1
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.5,
-     "rank": "D",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
-      "p": 2.5
+      "p": 4.2
      }
     },
     "defesa": {
@@ -2056,7 +2421,7 @@
      "nivel_eq": 5.7,
      "rank": "C+",
      "por_categoria": {
-      "p": 3.7
+      "p": 4.2
      }
     },
     "suporte": {
@@ -2084,31 +2449,7 @@
      }
     },
     {
-     "linha": "arma-espiritual",
-     "categoria": "p",
-     "peso": 2,
-     "nota": "",
-     "gasto": {
-      "espacos": {
-       "1": 0.5,
-       "2": 1
-      }
-     }
-    },
-    {
-     "linha": "arma-espiritual",
-     "categoria": "np",
-     "peso": 1,
-     "nota": "",
-     "gasto": {
-      "espacos": {
-       "1": 0.5,
-       "2": 1
-      }
-     }
-    },
-    {
-     "linha": "guardioes-arma",
+     "linha": "punho+arma",
      "categoria": "p",
      "peso": 2,
      "nota": "",
@@ -2117,24 +2458,51 @@
        "1": 0.5,
        "2": 1,
        "4": 1
-      }
+      },
+      "canal": 1
+     }
+    },
+    {
+     "linha": "punho-barato+arma",
+     "categoria": "np",
+     "peso": 1,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 0.5,
+       "2": 1,
+       "3": 1
+      },
+      "canal": 1
+     }
+    },
+    {
+     "linha": "punho-barato+arma",
+     "categoria": "p",
+     "peso": 2,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 0.5,
+       "2": 1,
+       "3": 1
+      },
+      "canal": 1
      }
     }
    ],
    "sobra": {
     "espacos": {
-     "1": 2.0,
-     "3": 2
-    },
-    "canal": 2
+     "1": 2.0
+    }
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 3.5,
-     "rank": "C-",
+     "nivel_eq": 4.7,
+     "rank": "C",
      "por_categoria": {
-      "np": 3.3,
-      "p": 3.5
+      "np": 4.3,
+      "p": 4.9
      }
     },
     "defesa": {
@@ -2181,8 +2549,8 @@
      "nivel_eq": 5.7,
      "rank": "C+",
      "por_categoria": {
-      "np": 3.8,
-      "p": 4.7
+      "np": 4.3,
+      "p": 4.4
      }
     },
     "suporte": {
@@ -2199,15 +2567,17 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "bless+arma",
+     "linha": "punho-barato+arma",
      "categoria": "np",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1.5,
-       "2": 1
-      }
+       "1": 0.5,
+       "2": 1,
+       "3": 1
+      },
+      "canal": 1
      }
     },
     {
@@ -2223,43 +2593,46 @@
      }
     },
     {
-     "linha": "bless+arma",
+     "linha": "punho-barato+arma",
      "categoria": "np",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1.5,
-       "2": 1
-      }
+       "1": 0.5,
+       "2": 1,
+       "3": 1
+      },
+      "canal": 1
      }
     },
     {
-     "linha": "bless+arma",
+     "linha": "punho-barato+arma",
      "categoria": "p",
      "peso": 2,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1.5,
-       "2": 1
-      }
+       "1": 0.5,
+       "2": 1,
+       "3": 1
+      },
+      "canal": 1
      }
     }
    ],
    "sobra": {
     "espacos": {
-     "3": 2.0
-    },
-    "canal": 2
+     "1": 2.0
+    }
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.0,
-     "rank": "D",
+     "nivel_eq": 3.5,
+     "rank": "C-",
      "por_categoria": {
-      "np": 2.4,
-      "p": 1.7
+      "np": 4.7,
+      "p": 2.9
      }
     },
     "defesa": {
@@ -2306,16 +2679,16 @@
      "nivel_eq": 5.7,
      "rank": "C+",
      "por_categoria": {
-      "np": 3.7,
-      "p": 3.2
+      "np": 4.3,
+      "p": 3.5
      }
     },
     "suporte": {
-     "nivel_eq": 3.3,
-     "rank": "C-",
+     "nivel_eq": 0.8,
+     "rank": "E",
      "por_categoria": {
-      "np": 4.6,
-      "p": 2.7
+      "np": 0.8,
+      "p": 0.8
      }
     }
    }
@@ -2323,30 +2696,6 @@
   "foco_area": {
    "hypercharged": 1,
    "combates": [
-    {
-     "linha": "arma-espiritual",
-     "categoria": "np",
-     "peso": 1,
-     "nota": "",
-     "gasto": {
-      "espacos": {
-       "1": 0.5,
-       "2": 1
-      }
-     }
-    },
-    {
-     "linha": "arma-espiritual",
-     "categoria": "p",
-     "peso": 2,
-     "nota": "",
-     "gasto": {
-      "espacos": {
-       "1": 0.5,
-       "2": 1
-      }
-     }
-    },
     {
      "linha": "arma-espiritual",
      "categoria": "np",
@@ -2371,22 +2720,48 @@
        "4": 1
       }
      }
+    },
+    {
+     "linha": "punho-barato+arma",
+     "categoria": "np",
+     "peso": 1,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 0.5,
+       "2": 1,
+       "3": 1
+      },
+      "canal": 1
+     }
+    },
+    {
+     "linha": "punho-barato+arma",
+     "categoria": "p",
+     "peso": 2,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 0.5,
+       "2": 1,
+       "3": 1
+      },
+      "canal": 1
+     }
     }
    ],
    "sobra": {
     "espacos": {
-     "1": 2.0,
-     "3": 2
-    },
-    "canal": 2
+     "1": 2.0
+    }
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 3.5,
-     "rank": "C-",
+     "nivel_eq": 4.3,
+     "rank": "C",
      "por_categoria": {
-      "np": 3.3,
-      "p": 3.5
+      "np": 4.3,
+      "p": 4.3
      }
     },
     "defesa": {
@@ -2433,8 +2808,8 @@
      "nivel_eq": 5.7,
      "rank": "C+",
      "por_categoria": {
-      "np": 3.8,
-      "p": 4.7
+      "np": 4.3,
+      "p": 5.0
      }
     },
     "suporte": {
@@ -2573,7 +2948,7 @@
    }
   }
  },
- "segundos": 6.6,
+ "segundos": 11.7,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -3086,8 +3461,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.acertos_por_round": {
    "front": 1.5,
    "meio": 0.8,
@@ -3108,78 +3492,94 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "a29d9a644ddc",
+  "_planos": "a451e22eb1ce",
   "principal": {
    "dano": "5dc584a0bcdf",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "932b8e46af4a",
-   "suporte": "8002b6b08d09",
-   "controle": "26e8d91852ad"
+   "saves": "bc9c5643456a",
+   "area": "8da7eddda148",
+   "suporte": "b1e16aba23da",
+   "controle": "a384e9846934"
   },
   "bless": {
    "dano": "472fdf5a6ebd",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "c8a348577848",
-   "suporte": "384c1248658c",
-   "controle": "597f24417045"
+   "saves": "bc9c5643456a",
+   "area": "13f0a6cea2db",
+   "suporte": "17436ed86d0d",
+   "controle": "acc3b18bfa1b"
   },
   "arma-espiritual": {
    "dano": "b0f8e20a2897",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "57e0509b4832",
-   "suporte": "8002b6b08d09",
-   "controle": "b2a80b121c1c"
+   "saves": "bc9c5643456a",
+   "area": "d369b4f1d89f",
+   "suporte": "b1e16aba23da",
+   "controle": "ea36d401b766"
   },
   "guardioes": {
    "dano": "935b8c7bbc22",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "7fd34e39afc0",
-   "suporte": "8002b6b08d09",
-   "controle": "f36f1652fbde"
+   "saves": "bc9c5643456a",
+   "area": "5d994b7703ec",
+   "suporte": "b1e16aba23da",
+   "controle": "e512ce8128d4"
   },
   "guardioes-arma": {
    "dano": "0f466b9d0869",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "4811e9d3f688",
-   "suporte": "8002b6b08d09",
-   "controle": "dfac6c2f41cb"
+   "saves": "bc9c5643456a",
+   "area": "a6de42b3d52a",
+   "suporte": "b1e16aba23da",
+   "controle": "3ecdfd55cf5d"
   },
   "controle": {
    "dano": "472fdf5a6ebd",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "c8a348577848",
-   "suporte": "8002b6b08d09",
-   "controle": "5d4b9b0aefca"
+   "saves": "bc9c5643456a",
+   "area": "13f0a6cea2db",
+   "suporte": "b1e16aba23da",
+   "controle": "097ad305c796"
   },
   "punho": {
    "dano": "9562e2c7b380",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "86d36dbc8d7d",
-   "suporte": "8002b6b08d09",
-   "controle": "b4b9bc06f3b8"
+   "saves": "bc9c5643456a",
+   "area": "2f1a3764c5b5",
+   "suporte": "b1e16aba23da",
+   "controle": "4196653afde5"
+  },
+  "punho-barato": {
+   "dano": "2aa7bc3218ba",
+   "defesa": "f6c6837a9224",
+   "saves": "bc9c5643456a",
+   "area": "26024124c04b",
+   "suporte": "b1e16aba23da",
+   "controle": "2c4d586adfb9"
   },
   "bless+arma": {
    "dano": "f2893bd0197f",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "90bbbe2e8fb3",
-   "suporte": "384c1248658c",
-   "controle": "9aca204726b5"
+   "saves": "bc9c5643456a",
+   "area": "0b1fc38fa210",
+   "suporte": "17436ed86d0d",
+   "controle": "cacad1c4ef7e"
   },
   "punho+arma": {
    "dano": "5c1a69340e2d",
    "defesa": "f6c6837a9224",
-   "saves": "dc444810e5bf",
-   "area": "9bcf404600d2",
-   "suporte": "8002b6b08d09",
-   "controle": "689faa9dcf7a"
+   "saves": "bc9c5643456a",
+   "area": "172916f26d67",
+   "suporte": "b1e16aba23da",
+   "controle": "67934671282b"
+  },
+  "punho-barato+arma": {
+   "dano": "ae7931e3259e",
+   "defesa": "f6c6837a9224",
+   "saves": "bc9c5643456a",
+   "area": "27e08d0bb89e",
+   "suporte": "b1e16aba23da",
+   "controle": "ef314d29222f"
   }
  }
 }

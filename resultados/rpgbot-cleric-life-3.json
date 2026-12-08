@@ -853,13 +853,6 @@
     },
     "nivel_absoluto": 0.0,
     "rank_absoluto": "F"
-   },
-   "concentracao": {
-    "f": 0.576,
-    "p_save": 0.7,
-    "acertos": 1.5,
-    "grupo": "front",
-    "forma": false
    }
   },
   "reacao-absorb-elements": {
@@ -1066,17 +1059,10 @@
     },
     "nivel_absoluto": 0.0,
     "rank_absoluto": "F"
-   },
-   "concentracao": {
-    "f": 0.576,
-    "p_save": 0.7,
-    "acertos": 1.5,
-    "grupo": "front",
-    "forma": false
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
@@ -1093,20 +1079,9 @@
      }
     },
     {
-     "linha": "bless",
+     "linha": "preservar",
      "categoria": "p",
      "peso": 2,
-     "nota": "",
-     "gasto": {
-      "espacos": {
-       "1": 1.5
-      }
-     }
-    },
-    {
-     "linha": "preservar",
-     "categoria": "np",
-     "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
@@ -1117,18 +1092,32 @@
     },
     {
      "linha": "bless",
-     "categoria": "p",
-     "peso": 2,
+     "categoria": "np",
+     "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
        "1": 1.5
       }
      }
+    },
+    {
+     "linha": "preservar",
+     "categoria": "p",
+     "peso": 2,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 0.5
+      },
+      "canal": 1
+     }
     }
    ],
    "sobra": {
-    "espacos": {}
+    "espacos": {
+     "2": 1.0
+    }
    },
    "eixos": {
     "dano": {
@@ -1188,11 +1177,11 @@
      }
     },
     "suporte": {
-     "nivel_eq": 2.6,
+     "nivel_eq": 2.5,
      "rank": "D",
      "por_categoria": {
-      "np": 2.3,
-      "p": 2.8
+      "np": 2.8,
+      "p": 2.4
      }
     }
    }
@@ -1201,25 +1190,26 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "bless",
+     "linha": "preservar",
      "categoria": "p",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1.5
+       "1": 0.5,
+       "2": 1
       },
       "canal": 1
      },
      "extras": [
-      "preservar"
+      "controle"
      ]
     }
    ],
    "sobra": {
     "espacos": {
-     "1": 1.5,
-     "2": 2
+     "1": 2.5,
+     "2": 1
     }
    },
    "eixos": {
@@ -1252,10 +1242,10 @@
      }
     },
     "campo": {
-     "nivel_eq": 0.0,
-     "rank": "F",
+     "nivel_eq": 2.1,
+     "rank": "D",
      "por_categoria": {
-      "p": 0.0
+      "p": 2.1
      }
     },
     "corpo": {
@@ -1273,10 +1263,10 @@
      }
     },
     "suporte": {
-     "nivel_eq": 3.9,
-     "rank": "C-",
+     "nivel_eq": 2.4,
+     "rank": "D",
      "por_categoria": {
-      "p": 3.9
+      "p": 2.4
      }
     }
    }
@@ -1515,10 +1505,10 @@
      }
     },
     "suporte": {
-     "nivel_eq": 1.4,
+     "nivel_eq": 1.5,
      "rank": "D",
      "por_categoria": {
-      "np": 2.3,
+      "np": 2.6,
       "p": 0.9
      }
     }
@@ -1636,10 +1626,10 @@
      }
     },
     "suporte": {
-     "nivel_eq": 1.4,
+     "nivel_eq": 1.5,
      "rank": "D",
      "por_categoria": {
-      "np": 2.3,
+      "np": 2.6,
       "p": 0.9
      }
     }
@@ -1755,17 +1745,17 @@
      }
     },
     "suporte": {
-     "nivel_eq": 2.6,
+     "nivel_eq": 2.7,
      "rank": "D",
      "por_categoria": {
-      "np": 2.3,
+      "np": 2.6,
       "p": 2.8
      }
     }
    }
   }
  },
- "segundos": 1.4,
+ "segundos": 5.3,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -2249,8 +2239,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.acertos_por_round": {
    "front": 1.5,
    "meio": 0.8,
@@ -2271,46 +2270,46 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "e70f549793db",
+  "_planos": "f332650f8ee3",
   "principal": {
    "dano": "a3902dfe22db",
    "defesa": "8f29d9ac048b",
-   "saves": "c1f9b4644fc0",
-   "area": "2ff118c2b6ed",
-   "suporte": "62b063689581",
-   "controle": "925dbb28eb0b"
+   "saves": "b94cb731ae24",
+   "area": "e2e942184a8e",
+   "suporte": "c64a93a5c13d",
+   "controle": "e980870dc428"
   },
   "bless": {
    "dano": "2d42fd0e3d83",
    "defesa": "8f29d9ac048b",
-   "saves": "c1f9b4644fc0",
-   "area": "b43238ff13a0",
-   "suporte": "899fffaf454f",
-   "controle": "a56342cff040"
+   "saves": "b94cb731ae24",
+   "area": "505e529f6de2",
+   "suporte": "db7d964b8351",
+   "controle": "c393af9aeac5"
   },
   "controle": {
    "dano": "2d42fd0e3d83",
    "defesa": "8f29d9ac048b",
-   "saves": "c1f9b4644fc0",
-   "area": "b43238ff13a0",
-   "suporte": "62b063689581",
-   "controle": "cfbbcb3f1f31"
+   "saves": "b94cb731ae24",
+   "area": "505e529f6de2",
+   "suporte": "c64a93a5c13d",
+   "controle": "0a051e458f29"
   },
   "preservar": {
    "dano": "2d42fd0e3d83",
    "defesa": "8f29d9ac048b",
-   "saves": "c1f9b4644fc0",
-   "area": "b43238ff13a0",
-   "suporte": "8afc50f2b9d4",
-   "controle": "a56342cff040"
+   "saves": "b94cb731ae24",
+   "area": "505e529f6de2",
+   "suporte": "17a9860f764c",
+   "controle": "c393af9aeac5"
   },
   "reacao-absorb-elements": {
    "dano": "a3902dfe22db",
    "defesa": "8f29d9ac048b",
-   "saves": "e43de87fd91f",
-   "area": "2ff118c2b6ed",
-   "suporte": "62b063689581",
-   "controle": "925dbb28eb0b"
+   "saves": "9a1a1a43ada6",
+   "area": "e2e942184a8e",
+   "suporte": "c64a93a5c13d",
+   "controle": "e980870dc428"
   }
  }
 }

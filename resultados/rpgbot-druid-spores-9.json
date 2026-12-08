@@ -851,13 +851,6 @@
     },
     "nivel_absoluto": 1.03,
     "rank_absoluto": "D"
-   },
-   "concentracao": {
-    "f": 0.537,
-    "p_save": 0.65,
-    "acertos": 1.5,
-    "grupo": "front",
-    "forma": false
    }
   },
   "controle+simbionte": {
@@ -1329,13 +1322,13 @@
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "controle+simbionte",
+     "linha": "principal+simbionte",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -1345,10 +1338,13 @@
        "4": 1
       },
       "forma_selvagem": 1
-     }
+     },
+     "extras": [
+      "controle"
+     ]
     },
     {
-     "linha": "controle+simbionte",
+     "linha": "principal+simbionte",
      "categoria": "p",
      "peso": 2,
      "nota": "",
@@ -1358,10 +1354,13 @@
        "4": 1
       },
       "forma_selvagem": 1
-     }
+     },
+     "extras": [
+      "controle"
+     ]
     },
     {
-     "linha": "controle+simbionte",
+     "linha": "principal+simbionte",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -1371,10 +1370,13 @@
        "4": 1
       },
       "forma_selvagem": 1
-     }
+     },
+     "extras": [
+      "controle"
+     ]
     },
     {
-     "linha": "controle+simbionte",
+     "linha": "principal+simbionte",
      "categoria": "p",
      "peso": 2,
      "nota": "",
@@ -1384,7 +1386,10 @@
        "4": 1
       },
       "forma_selvagem": 1
-     }
+     },
+     "extras": [
+      "controle"
+     ]
     }
    ],
    "sobra": {
@@ -1396,11 +1401,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.3,
-     "rank": "D",
+     "nivel_eq": 3.5,
+     "rank": "C-",
      "por_categoria": {
-      "np": 2.3,
-      "p": 2.3
+      "np": 3.5,
+      "p": 3.5
      }
     },
     "defesa": {
@@ -1436,19 +1441,19 @@
      }
     },
     "corpo": {
-     "nivel_eq": 14.8,
+     "nivel_eq": 14.7,
      "rank": "A+",
      "por_categoria": {
-      "np": 14.8,
-      "p": 14.8
+      "np": 14.7,
+      "p": 14.7
      }
     },
     "area": {
      "nivel_eq": 4.2,
      "rank": "C",
      "por_categoria": {
-      "np": 4.1,
-      "p": 4.1
+      "np": 4.2,
+      "p": 4.2
      }
     },
     "suporte": {
@@ -1465,7 +1470,7 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "controle+simbionte",
+     "linha": "principal+simbionte",
      "categoria": "p",
      "peso": 1,
      "nota": "",
@@ -1475,7 +1480,10 @@
        "4": 1
       },
       "forma_selvagem": 1
-     }
+     },
+     "extras": [
+      "controle"
+     ]
     }
    ],
    "sobra": {
@@ -1490,10 +1498,10 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.3,
-     "rank": "D",
+     "nivel_eq": 3.5,
+     "rank": "C-",
      "por_categoria": {
-      "p": 2.3
+      "p": 3.5
      }
     },
     "defesa": {
@@ -1525,17 +1533,17 @@
      }
     },
     "corpo": {
-     "nivel_eq": 14.8,
+     "nivel_eq": 14.7,
      "rank": "A+",
      "por_categoria": {
-      "p": 14.8
+      "p": 14.7
      }
     },
     "area": {
      "nivel_eq": 4.2,
      "rank": "C",
      "por_categoria": {
-      "p": 4.1
+      "p": 4.2
      }
     },
     "suporte": {
@@ -1610,11 +1618,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.8,
-     "rank": "D",
+     "nivel_eq": 3.5,
+     "rank": "C-",
      "por_categoria": {
-      "np": 2.8,
-      "p": 2.8
+      "np": 3.5,
+      "p": 3.5
      }
     },
     "defesa": {
@@ -1868,11 +1876,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.8,
-     "rank": "D",
+     "nivel_eq": 3.5,
+     "rank": "C-",
      "por_categoria": {
-      "np": 2.8,
-      "p": 2.8
+      "np": 3.5,
+      "p": 3.5
      }
     },
     "defesa": {
@@ -2064,7 +2072,7 @@
    }
   }
  },
- "segundos": 2.5,
+ "segundos": 5.5,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -2548,8 +2556,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.acertos_por_round": {
    "front": 1.5,
    "meio": 0.8,
@@ -2570,54 +2587,54 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "5a32ef5ec014",
+  "_planos": "d7da84d130c6",
   "principal": {
    "dano": "b2ecd6106845",
    "defesa": "eab063c16b58",
-   "saves": "33e0e0900f4a",
-   "area": "d39edbff9112",
-   "suporte": "617d8ee34d7d",
-   "controle": "4f81c7ceb2da"
+   "saves": "7e92a4dad590",
+   "area": "1462497ef5ce",
+   "suporte": "b6bba12166a8",
+   "controle": "e87f9978fda4"
   },
   "controle": {
    "dano": "e2b43a56334c",
    "defesa": "eab063c16b58",
-   "saves": "33e0e0900f4a",
-   "area": "9afacc4ec604",
-   "suporte": "617d8ee34d7d",
-   "controle": "8baff7d31348"
+   "saves": "7e92a4dad590",
+   "area": "cd5a88bd4f4f",
+   "suporte": "b6bba12166a8",
+   "controle": "908f34ba9978"
   },
   "controle-barato": {
    "dano": "e2b43a56334c",
    "defesa": "eab063c16b58",
-   "saves": "33e0e0900f4a",
-   "area": "9afacc4ec604",
-   "suporte": "617d8ee34d7d",
-   "controle": "5b82d54c139c"
+   "saves": "7e92a4dad590",
+   "area": "cd5a88bd4f4f",
+   "suporte": "b6bba12166a8",
+   "controle": "ec4a99d98f42"
   },
   "principal+simbionte": {
    "dano": "19dead639832",
    "defesa": "038d538a9b61",
-   "saves": "1c177390badc",
-   "area": "96ee0c7ac315",
-   "suporte": "617d8ee34d7d",
-   "controle": "e91c1835fd70"
+   "saves": "9b97bfa859b4",
+   "area": "5a567a0d43ef",
+   "suporte": "b6bba12166a8",
+   "controle": "f536a3876069"
   },
   "controle+simbionte": {
    "dano": "368e7e37a9dd",
    "defesa": "038d538a9b61",
-   "saves": "1c177390badc",
-   "area": "dc9ec50be5bb",
-   "suporte": "617d8ee34d7d",
-   "controle": "95510cda9736"
+   "saves": "9b97bfa859b4",
+   "area": "c56088395360",
+   "suporte": "b6bba12166a8",
+   "controle": "57ea4a1789ed"
   },
   "controle-barato+simbionte": {
    "dano": "368e7e37a9dd",
    "defesa": "038d538a9b61",
-   "saves": "1c177390badc",
-   "area": "dc9ec50be5bb",
-   "suporte": "617d8ee34d7d",
-   "controle": "9bba61a5e1be"
+   "saves": "9b97bfa859b4",
+   "area": "c56088395360",
+   "suporte": "b6bba12166a8",
+   "controle": "9ec0ee9a176c"
   }
  }
 }

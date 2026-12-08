@@ -4,7 +4,7 @@
  "grupo": "RPGBot",
  "nivel": 11,
  "build": "Monk (Mercy), meio-elfo da floresta, chicote como arma dedicada; Slasher 4, Des 20 8, Sab 18 12",
- "impressao": "c3df880ddc",
+ "impressao": "7f1d5cf4b8",
  "versao": "0.9.0",
  "modo": "completo",
  "linhas": {
@@ -695,6 +695,204 @@
     "rank_absoluto": "C-"
    }
   },
+  "mao-cura": {
+   "hipotese": "Flurry todo round (4 ki) com um golpe trocado por Hand of Healing + Hand of Harm grátis",
+   "principal": [],
+   "dano": {
+    "dpr": {
+     "CA 11": 35.5,
+     "CA 12": 34.1,
+     "CA 15": 29.7,
+     "CA 16": 28.2,
+     "CA 18": 25.1,
+     "CA 20": 21.9,
+     "CA 22": 18.4,
+     "CA 24": 14.6,
+     "CA 25": 12.7
+    },
+    "nivel_eq": 7.6,
+    "rank": "B",
+    "perfil": "Equilibrado",
+    "nivel_bruta": 7.4,
+    "nivel_precisa": 7.7,
+    "medido": false
+   },
+   "defesa": {
+    "pv_efetivo": 91,
+    "ca": 18,
+    "blindagem": 7.44,
+    "durabilidade": 5.1,
+    "nivel_blindagem": 8.2,
+    "nivel_durabilidade": 8.2,
+    "nivel_eq": 8.2,
+    "rank": "B+",
+    "perfil": "Equilibrado",
+    "reacoes_usadas": []
+   },
+   "saves": {
+    "resiliencia": {
+     "nivel_eq": 17.09,
+     "rank": "S",
+     "turnos_livres": [
+      3.76,
+      3.82,
+      3.75,
+      2.95,
+      3.22,
+      3.23,
+      3.62,
+      3.47,
+      3.04,
+      2.75
+     ]
+    },
+    "vontade": {
+     "nivel_eq": 8.15,
+     "rank": "B+",
+     "turnos_livres": [
+      3.16,
+      2.05,
+      1.64,
+      1.67,
+      1.18,
+      0.69,
+      1.5,
+      1.4,
+      1.3,
+      1.68
+     ]
+    }
+   },
+   "area": {
+    "nivel_eq": 4.6,
+    "rank": "C",
+    "rounds": {
+     "1": 2.35,
+     "2": 2.83,
+     "3": 2.83,
+     "4": 3.0,
+     "5": 3.04,
+     "6": 3.04,
+     "7": 3.04,
+     "8": 3.84,
+     "9": 3.7,
+     "10": 3.7,
+     "11": 3.97,
+     "12": 3.97,
+     "13": 4.6,
+     "14": 4.6,
+     "15": 4.6,
+     "16": 4.6,
+     "17": 5.18,
+     "18": 5.18,
+     "19": 5.88,
+     "20": 5.22
+    },
+    "usos": 0,
+    "antigo": null,
+    "melhor": "dano de alvo único",
+    "areas": []
+   },
+   "suporte": {
+    "ofensivo": 0,
+    "defensivo": 10.8,
+    "total": 10.8,
+    "nivel_ofensivo": 0.0,
+    "nivel_defensivo": 8.7,
+    "nivel_eq": 4.2,
+    "rank": "C",
+    "perfil": "Protetor",
+    "fonte_principal": "Hand of Healing (levanta um caído)",
+    "fontes": [
+     {
+      "nome": "Hand of Healing (levanta um caído)",
+      "lado": "def",
+      "valor": 3.88
+     },
+     {
+      "nome": "Hand of Healing (aliado de pé)",
+      "lado": "def",
+      "valor": 3.54
+     },
+     {
+      "nome": "Physician's Touch (tira a condição na Hand of Healing)",
+      "lado": "def",
+      "valor": 3.38
+     }
+    ]
+   },
+   "orcamento": {
+    "reacao": [],
+    "acao_bonus": [],
+    "concentracao": [],
+    "reacao_livre": 1.0,
+    "espacos_por_eixo": {},
+    "outros": {}
+   },
+   "controle": {
+    "nivel_eq": 2.47,
+    "rank": "D",
+    "nivel_campo": 3.55,
+    "rank_campo": "C-",
+    "nivel_controle": 3.43,
+    "nivel_atencao": 0.73,
+    "rank_atencao": "E",
+    "vidas_total": 0.191,
+    "vidas_campo": 0.308,
+    "vidas_atencao": 0.023,
+    "corpo": {
+     "T": 0.023,
+     "S": 0.129,
+     "P": -0.107,
+     "chave": "T0S+P-",
+     "perfil": "Redirecionador"
+    },
+    "nivel_corpo": 11.0,
+    "rank_corpo": "A",
+    "corpo_busca": [
+     [
+      11,
+      0.023
+     ]
+    ],
+    "por_tipo": {
+     "Minions + minibosses": 0.18,
+     "Party de elite": 0.59,
+     "Horda + chefe": 0.83,
+     "Horda": 0.0,
+     "Dupla": 2.69,
+     "Chefe sozinho": 6.92
+    },
+    "negacao_por_fonte": {
+     "Minions + minibosses": {
+      "Physician's Touch (envenenado, sem save)": 0.0648,
+      "Corpo (ameaça)": 0.0106
+     },
+     "Party de elite": {
+      "Physician's Touch (envenenado, sem save)": 0.0754,
+      "Corpo (ameaça)": 0.006
+     },
+     "Horda + chefe": {
+      "Physician's Touch (envenenado, sem save)": 0.0993,
+      "Corpo (ameaça)": 0.0076
+     },
+     "Horda": {
+      "Physician's Touch (envenenado, sem save)": 0.0502,
+      "Corpo (ameaça)": 0.016
+     },
+     "Dupla": {
+      "Physician's Touch (envenenado, sem save)": 0.149,
+      "Corpo (ameaça)": 0.0064
+     },
+     "Chefe sozinho": {
+      "Physician's Touch (envenenado, sem save)": 0.2166,
+      "Corpo (ameaça)": 0.0079
+     }
+    },
+    "nivel_absoluto": 3.05,
+    "rank_absoluto": "C-"
+   }
+  },
   "atordoar": {
    "hipotese": "Flurry em 2 rounds + 2 tentativas de Stunning Strike (4 ki) (chicote com o dado de Martial Arts)",
    "principal": [],
@@ -804,13 +1002,13 @@
    "controle": {
     "nivel_eq": 0.25,
     "rank": "F",
-    "nivel_campo": 1.68,
+    "nivel_campo": 1.71,
     "rank_campo": "D",
-    "nivel_controle": 0.97,
+    "nivel_controle": 1.6,
     "nivel_atencao": 0.75,
     "rank_atencao": "E",
-    "vidas_total": 0.002,
-    "vidas_campo": 0.124,
+    "vidas_total": 0.008,
+    "vidas_campo": 0.13,
     "vidas_atencao": 0.026,
     "corpo": {
      "T": 0.026,
@@ -857,7 +1055,7 @@
       "Corpo (ameaça)": 0.0064
      },
      "Chefe sozinho": {
-      "Stunning Strike (ki)": 0.0,
+      "Stunning Strike (ki)": 0.0088,
       "Corpo (ameaça)": 0.0079
      }
     },
@@ -1194,13 +1392,13 @@
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -1210,7 +1408,7 @@
      }
     },
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "p",
      "peso": 2,
      "nota": "",
@@ -1220,7 +1418,7 @@
      }
     },
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -1230,7 +1428,7 @@
      }
     },
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "p",
      "peso": 2,
      "nota": "",
@@ -1246,11 +1444,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 9.0,
-     "rank": "B+",
+     "nivel_eq": 7.6,
+     "rank": "B",
      "por_categoria": {
-      "np": 9.0,
-      "p": 9.0
+      "np": 7.6,
+      "p": 7.6
      }
     },
     "defesa": {
@@ -1297,16 +1495,16 @@
      "nivel_eq": 4.8,
      "rank": "C",
      "por_categoria": {
-      "np": 4.8,
-      "p": 4.8
+      "np": 4.6,
+      "p": 4.6
      }
     },
     "suporte": {
-     "nivel_eq": 0.7,
-     "rank": "E",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
-      "np": 0.7,
-      "p": 0.7
+      "np": 4.2,
+      "p": 4.2
      }
     }
    }
@@ -1315,7 +1513,7 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "p",
      "peso": 1,
      "nota": "",
@@ -1331,10 +1529,10 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 9.0,
-     "rank": "B+",
+     "nivel_eq": 7.6,
+     "rank": "B",
      "por_categoria": {
-      "p": 9.0
+      "p": 7.6
      }
     },
     "defesa": {
@@ -1376,14 +1574,14 @@
      "nivel_eq": 4.8,
      "rank": "C",
      "por_categoria": {
-      "p": 4.8
+      "p": 4.6
      }
     },
     "suporte": {
-     "nivel_eq": 0.7,
-     "rank": "E",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
-      "p": 0.7
+      "p": 4.2
      }
     }
    }
@@ -1737,7 +1935,7 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -1747,7 +1945,7 @@
      }
     },
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "p",
      "peso": 2,
      "nota": "",
@@ -1757,7 +1955,7 @@
      }
     },
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "np",
      "peso": 1,
      "nota": "",
@@ -1767,7 +1965,7 @@
      }
     },
     {
-     "linha": "mao-da-morte",
+     "linha": "mao-cura",
      "categoria": "p",
      "peso": 2,
      "nota": "",
@@ -1783,11 +1981,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 9.0,
-     "rank": "B+",
+     "nivel_eq": 7.6,
+     "rank": "B",
      "por_categoria": {
-      "np": 9.0,
-      "p": 9.0
+      "np": 7.6,
+      "p": 7.6
      }
     },
     "defesa": {
@@ -1834,22 +2032,22 @@
      "nivel_eq": 4.8,
      "rank": "C",
      "por_categoria": {
-      "np": 4.8,
-      "p": 4.8
+      "np": 4.6,
+      "p": 4.6
      }
     },
     "suporte": {
-     "nivel_eq": 0.7,
-     "rank": "E",
+     "nivel_eq": 4.2,
+     "rank": "C",
      "por_categoria": {
-      "np": 0.7,
-      "p": 0.7
+      "np": 4.2,
+      "p": 4.2
      }
     }
    }
   }
  },
- "segundos": 2.5,
+ "segundos": 6.5,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -2333,8 +2531,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.ativa": 1,
   "moeda.ca_ref_base": 14,
   "moeda.ca_ref_niveis_por_ponto": 4,
@@ -2349,56 +2556,64 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "64a899b65809",
+  "_planos": "e9335c667e92",
   "principal": {
    "dano": "39da03f11731",
    "defesa": "f87ac945c6d8",
-   "saves": "e70f16be8cbe",
-   "area": "d89de8eb0c1c",
-   "controle": "12c5816e9cd8"
+   "saves": "1480fdb1e919",
+   "area": "41625a5994fc",
+   "controle": "6c71efd66b74"
   },
   "meia-rajada": {
    "dano": "28d822796d39",
    "defesa": "f87ac945c6d8",
-   "saves": "e70f16be8cbe",
-   "area": "1928b3e903fb",
-   "controle": "8e15eb20be1a"
+   "saves": "1480fdb1e919",
+   "area": "1eb6a2d7eacd",
+   "controle": "10a5fb5333e1"
   },
   "rajada": {
    "dano": "88412eedc699",
    "defesa": "f87ac945c6d8",
-   "saves": "e70f16be8cbe",
-   "area": "af812872c406",
-   "controle": "c2b0f6ec49f4"
+   "saves": "1480fdb1e919",
+   "area": "55ff8e682c0c",
+   "controle": "2e2eadbe8a80"
   },
   "mao-da-morte": {
    "dano": "f37bff7cc9da",
    "defesa": "f87ac945c6d8",
-   "saves": "e70f16be8cbe",
-   "area": "0de377511523",
-   "suporte": "f33b9acf2a63",
-   "controle": "8fd51345ac99"
+   "saves": "1480fdb1e919",
+   "area": "717143255a4a",
+   "suporte": "042816d06dd6",
+   "controle": "f65716460c64"
+  },
+  "mao-cura": {
+   "dano": "a92fbaa7fc9a",
+   "defesa": "f87ac945c6d8",
+   "saves": "1480fdb1e919",
+   "area": "a1eba498d592",
+   "suporte": "fa17dffe241e",
+   "controle": "5e3f4e457c1a"
   },
   "atordoar": {
    "dano": "28d822796d39",
    "defesa": "f87ac945c6d8",
-   "saves": "e70f16be8cbe",
-   "area": "1928b3e903fb",
-   "controle": "b0365d7136db"
+   "saves": "1480fdb1e919",
+   "area": "1eb6a2d7eacd",
+   "controle": "1d64c77764a1"
   },
   "mira": {
    "dano": "0de73a4e0205",
    "defesa": "f87ac945c6d8",
-   "saves": "e70f16be8cbe",
-   "area": "3b19fd65ae12",
-   "controle": "378e23fd6ccd"
+   "saves": "1480fdb1e919",
+   "area": "936ede217233",
+   "controle": "f75109524272"
   },
   "rajada-mira": {
    "dano": "9cfec71bc0fb",
    "defesa": "f87ac945c6d8",
-   "saves": "e70f16be8cbe",
-   "area": "4f52914c43ed",
-   "controle": "5c6fa4c42e52"
+   "saves": "1480fdb1e919",
+   "area": "7ffe6cf08e45",
+   "controle": "9e1306cd70af"
   }
  }
 }

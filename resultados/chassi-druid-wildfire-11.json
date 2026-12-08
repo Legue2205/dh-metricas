@@ -1290,13 +1290,6 @@
     },
     "nivel_absoluto": 4.45,
     "rank_absoluto": "C"
-   },
-   "concentracao": {
-    "f": 0.723,
-    "p_save": 0.7,
-    "acertos": 0.8,
-    "grupo": "meio",
-    "forma": false
    }
   },
   "controle+espirito": {
@@ -2502,13 +2495,6 @@
     },
     "nivel_absoluto": 3.14,
     "rank_absoluto": "C-"
-   },
-   "concentracao": {
-    "f": 0.723,
-    "p_save": 0.7,
-    "acertos": 0.8,
-    "grupo": "meio",
-    "forma": false
    }
   },
   "reacao-absorb-elements": {
@@ -2700,36 +2686,29 @@
     },
     "nivel_absoluto": 3.29,
     "rank_absoluto": "C-"
-   },
-   "concentracao": {
-    "f": 0.723,
-    "p_save": 0.7,
-    "acertos": 0.8,
-    "grupo": "meio",
-    "forma": false
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "controle+espirito",
+     "linha": "principal+espirito",
      "categoria": "np",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 0.5,
-       "4": 1,
-       "5": 1
+       "1": 1.5,
+       "4": 1
       },
       "forma_selvagem": 0.5
      },
      "extras": [
-      "area-barata"
+      "area-barata",
+      "controle-barato"
      ]
     },
     {
@@ -2750,13 +2729,14 @@
      ]
     },
     {
-     "linha": "controle-barato+espirito",
+     "linha": "controle+espirito",
      "categoria": "np",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1.5
+       "1": 0.5,
+       "5": 1
       },
       "forma_selvagem": 0.5
      }
@@ -2789,10 +2769,10 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 5.8,
+     "nivel_eq": 5.9,
      "rank": "C+",
      "por_categoria": {
-      "np": 4.1,
+      "np": 4.5,
       "p": 6.6
      }
     },
@@ -2829,10 +2809,10 @@
      }
     },
     "corpo": {
-     "nivel_eq": 21.8,
+     "nivel_eq": 21.5,
      "rank": "S",
      "por_categoria": {
-      "np": 20.0,
+      "np": 19.2,
       "p": 22.7
      }
     },
@@ -2840,8 +2820,8 @@
      "nivel_eq": 7.6,
      "rank": "B",
      "por_categoria": {
-      "np": 5.3,
-      "p": 7.8
+      "np": 5.8,
+      "p": 8.6
      }
     },
     "suporte": {
@@ -2932,7 +2912,7 @@
      "nivel_eq": 7.6,
      "rank": "B",
      "por_categoria": {
-      "p": 9.3
+      "p": 10.1
      }
     },
     "suporte": {
@@ -3009,11 +2989,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 6.0,
-     "rank": "C+",
+     "nivel_eq": 6.2,
+     "rank": "B-",
      "por_categoria": {
-      "np": 4.6,
-      "p": 6.7
+      "np": 4.9,
+      "p": 6.8
      }
     },
     "defesa": {
@@ -3060,7 +3040,7 @@
      "nivel_eq": 7.6,
      "rank": "B",
      "por_categoria": {
-      "np": 4.4,
+      "np": 4.5,
       "p": 5.8
      }
     },
@@ -3279,11 +3259,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.8,
-     "rank": "D",
+     "nivel_eq": 3.1,
+     "rank": "C-",
      "por_categoria": {
-      "np": 2.6,
-      "p": 2.9
+      "np": 3.1,
+      "p": 3.1
      }
     },
     "defesa": {
@@ -3330,8 +3310,8 @@
      "nivel_eq": 7.6,
      "rank": "B",
      "por_categoria": {
-      "np": 6.5,
-      "p": 7.1
+      "np": 7.4,
+      "p": 7.5
      }
     },
     "suporte": {
@@ -3459,7 +3439,7 @@
      "nivel_eq": 7.6,
      "rank": "B",
      "por_categoria": {
-      "np": 6.3,
+      "np": 7.1,
       "p": 5.9
      }
     },
@@ -3474,7 +3454,7 @@
    }
   }
  },
- "segundos": 10.2,
+ "segundos": 15.2,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -3958,8 +3938,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.acertos_por_round": {
    "front": 1.5,
    "meio": 0.8,
@@ -3985,102 +3974,102 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "ff244c12841f",
+  "_planos": "89df14c65c32",
   "principal": {
    "dano": "5f4881dafb06",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "8e95f1e16675",
-   "suporte": "d8a9f2f78a41",
-   "controle": "29391526ba5e"
+   "saves": "8516d0c9712e",
+   "area": "0a0d3a7195ee",
+   "suporte": "da8ad7161372",
+   "controle": "7669dc85bc1d"
   },
   "controle": {
    "dano": "15c3bb41571e",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "71844b934bc3",
-   "suporte": "d8a9f2f78a41",
-   "controle": "fc68ae3727d1"
+   "saves": "8516d0c9712e",
+   "area": "4d1ad1a37329",
+   "suporte": "da8ad7161372",
+   "controle": "c73b1f7302a5"
   },
   "controle-barato": {
    "dano": "15c3bb41571e",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "71844b934bc3",
-   "suporte": "d8a9f2f78a41",
-   "controle": "613554baf161"
+   "saves": "8516d0c9712e",
+   "area": "4d1ad1a37329",
+   "suporte": "da8ad7161372",
+   "controle": "cdaa950ae244"
   },
   "area": {
    "dano": "21803c704616",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "eecf8061e45a",
-   "suporte": "d8a9f2f78a41",
-   "controle": "19fb1dc0ba8a"
+   "saves": "8516d0c9712e",
+   "area": "4ecaa4e0a946",
+   "suporte": "da8ad7161372",
+   "controle": "20df7cbee4f2"
   },
   "invocacao": {
    "dano": "d3fbc7ebbcca",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "02f6d30f34a2",
-   "suporte": "d8a9f2f78a41",
-   "controle": "c12decb5db53"
+   "saves": "8516d0c9712e",
+   "area": "c6a22d3240f2",
+   "suporte": "da8ad7161372",
+   "controle": "70e9b3df67cd"
   },
   "principal+espirito": {
    "dano": "4336274f949a",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "65029240e664",
-   "suporte": "d8a9f2f78a41",
-   "controle": "67740a9b76a3"
+   "saves": "8516d0c9712e",
+   "area": "b455ac059f5f",
+   "suporte": "da8ad7161372",
+   "controle": "da85b5c06333"
   },
   "controle+espirito": {
    "dano": "16c00ec52359",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "262b5f1f874b",
-   "suporte": "d8a9f2f78a41",
-   "controle": "5ddab3b2a684"
+   "saves": "8516d0c9712e",
+   "area": "e12e951319e1",
+   "suporte": "da8ad7161372",
+   "controle": "ed083aff8b55"
   },
   "controle-barato+espirito": {
    "dano": "16c00ec52359",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "262b5f1f874b",
-   "suporte": "d8a9f2f78a41",
-   "controle": "2862a253caa2"
+   "saves": "8516d0c9712e",
+   "area": "e12e951319e1",
+   "suporte": "da8ad7161372",
+   "controle": "0db217a98ff0"
   },
   "area+espirito": {
    "dano": "258d9537d458",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "e71068333392",
-   "suporte": "d8a9f2f78a41",
-   "controle": "245773b2dd22"
+   "saves": "8516d0c9712e",
+   "area": "a2936641f05e",
+   "suporte": "da8ad7161372",
+   "controle": "b895c6a91eb4"
   },
   "invocacao+espirito": {
    "dano": "514a03462b4b",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "f7b3be68c245",
-   "suporte": "d8a9f2f78a41",
-   "controle": "7e2eaabea75b"
+   "saves": "8516d0c9712e",
+   "area": "9db0830f00fa",
+   "suporte": "da8ad7161372",
+   "controle": "2607f595259d"
   },
   "area-barata": {
    "dano": "21803c704616",
    "defesa": "6726ebd13c3e",
-   "saves": "901a436bf5c7",
-   "area": "868a57213a57",
-   "suporte": "d8a9f2f78a41",
-   "controle": "19fb1dc0ba8a"
+   "saves": "8516d0c9712e",
+   "area": "ac4e87ce20a0",
+   "suporte": "da8ad7161372",
+   "controle": "20df7cbee4f2"
   },
   "reacao-absorb-elements": {
    "dano": "5f4881dafb06",
    "defesa": "6726ebd13c3e",
-   "saves": "0a06f50bef4a",
-   "area": "8e95f1e16675",
-   "suporte": "d8a9f2f78a41",
-   "controle": "29391526ba5e"
+   "saves": "e3fe2ae48152",
+   "area": "0a0d3a7195ee",
+   "suporte": "da8ad7161372",
+   "controle": "7669dc85bc1d"
   }
  }
 }

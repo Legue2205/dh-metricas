@@ -1217,13 +1217,6 @@
     },
     "nivel_absoluto": 0.0,
     "rank_absoluto": "F"
-   },
-   "concentracao": {
-    "f": 0.537,
-    "p_save": 0.65,
-    "acertos": 1.5,
-    "grupo": "front",
-    "forma": false
    }
   },
   "controle+forma": {
@@ -2273,13 +2266,6 @@
     },
     "nivel_absoluto": 2.61,
     "rank_absoluto": "D"
-   },
-   "concentracao": {
-    "f": 0.69,
-    "p_save": 0.65,
-    "acertos": 0.8,
-    "grupo": "meio",
-    "forma": false
    }
   },
   "reacao-absorb-elements": {
@@ -2466,17 +2452,10 @@
     },
     "nivel_absoluto": 1.9,
     "rank_absoluto": "D"
-   },
-   "concentracao": {
-    "f": 0.69,
-    "p_save": 0.65,
-    "acertos": 0.8,
-    "grupo": "meio",
-    "forma": false
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
@@ -2584,8 +2563,8 @@
      }
     },
     "area": {
-     "nivel_eq": 4.9,
-     "rank": "C",
+     "nivel_eq": 6.1,
+     "rank": "B-",
      "por_categoria": {
       "np": 1.4,
       "p": 2.6
@@ -2669,8 +2648,8 @@
      }
     },
     "area": {
-     "nivel_eq": 4.9,
-     "rank": "C",
+     "nivel_eq": 6.1,
+     "rank": "B-",
      "por_categoria": {
       "p": 3.8
      }
@@ -2706,10 +2685,14 @@
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 0.5
+       "1": 0.5,
+       "4": 1
       },
       "forma_selvagem": 1
-     }
+     },
+     "extras": [
+      "invocacao"
+     ]
     },
     {
      "linha": "principal+forma",
@@ -2724,14 +2707,13 @@
      }
     },
     {
-     "linha": "invocacao+forma",
+     "linha": "principal+forma",
      "categoria": "p",
      "peso": 2,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 0.5,
-       "4": 1
+       "1": 0.5
       },
       "forma_selvagem": 1
      }
@@ -2746,11 +2728,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.9,
-     "rank": "D",
+     "nivel_eq": 4.3,
+     "rank": "C",
      "por_categoria": {
-      "np": 2.5,
-      "p": 3.1
+      "np": 3.7,
+      "p": 4.6
      }
     },
     "defesa": {
@@ -2786,19 +2768,19 @@
      }
     },
     "corpo": {
-     "nivel_eq": 10.1,
-     "rank": "A-",
+     "nivel_eq": 9.5,
+     "rank": "B+",
      "por_categoria": {
       "np": 7.0,
-      "p": 11.7
+      "p": 10.8
      }
     },
     "area": {
-     "nivel_eq": 4.9,
-     "rank": "C",
+     "nivel_eq": 6.1,
+     "rank": "B-",
      "por_categoria": {
-      "np": 3.2,
-      "p": 3.3
+      "np": 4.2,
+      "p": 5.1
      }
     },
     "suporte": {
@@ -2917,8 +2899,8 @@
      }
     },
     "area": {
-     "nivel_eq": 4.9,
-     "rank": "C",
+     "nivel_eq": 6.1,
+     "rank": "B-",
      "por_categoria": {
       "np": 1.4,
       "p": 1.4
@@ -2998,11 +2980,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 2.1,
-     "rank": "D",
+     "nivel_eq": 3.3,
+     "rank": "C-",
      "por_categoria": {
-      "np": 2.5,
-      "p": 1.9
+      "np": 3.7,
+      "p": 3.2
      }
     },
     "defesa": {
@@ -3046,11 +3028,11 @@
      }
     },
     "area": {
-     "nivel_eq": 4.9,
-     "rank": "C",
+     "nivel_eq": 6.1,
+     "rank": "B-",
      "por_categoria": {
-      "np": 3.2,
-      "p": 4.6
+      "np": 4.2,
+      "p": 6.2
      }
     },
     "suporte": {
@@ -3173,8 +3155,8 @@
      }
     },
     "area": {
-     "nivel_eq": 4.9,
-     "rank": "C",
+     "nivel_eq": 6.1,
+     "rank": "B-",
      "por_categoria": {
       "np": 3.2,
       "p": 3.4
@@ -3191,7 +3173,7 @@
    }
   }
  },
- "segundos": 7.8,
+ "segundos": 26.5,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -3675,8 +3657,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.acertos_por_round": {
    "front": 1.5,
    "meio": 0.8,
@@ -3700,102 +3691,102 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "d3a2ab03bcf1",
+  "_planos": "a711a4a98a30",
   "principal": {
    "dano": "8737e4d8e530",
    "defesa": "cbbe04de7219",
-   "saves": "9d3c3e814b0c",
-   "area": "95e35b714caa",
-   "suporte": "9a8e3b2be428",
-   "controle": "27dd3094afd8"
+   "saves": "456ba69fe1d2",
+   "area": "ba861a300614",
+   "suporte": "66c3ceb33e35",
+   "controle": "cddfd425fb2a"
   },
   "controle": {
    "dano": "730e67af7154",
    "defesa": "cbbe04de7219",
-   "saves": "9d3c3e814b0c",
-   "area": "a2855aa68d80",
-   "suporte": "9a8e3b2be428",
-   "controle": "a43b464f9177"
+   "saves": "456ba69fe1d2",
+   "area": "67d7defd6b43",
+   "suporte": "66c3ceb33e35",
+   "controle": "bfe9cb1633ac"
   },
   "controle-barato": {
    "dano": "730e67af7154",
    "defesa": "cbbe04de7219",
-   "saves": "9d3c3e814b0c",
-   "area": "a2855aa68d80",
-   "suporte": "9a8e3b2be428",
-   "controle": "4c73801f2e84"
+   "saves": "456ba69fe1d2",
+   "area": "67d7defd6b43",
+   "suporte": "66c3ceb33e35",
+   "controle": "8ace6e5d9b03"
   },
   "area": {
    "dano": "154e8960fc40",
    "defesa": "cbbe04de7219",
-   "saves": "9d3c3e814b0c",
-   "area": "a2229c088f3d",
-   "suporte": "9a8e3b2be428",
-   "controle": "6e0c7a1867d9"
+   "saves": "456ba69fe1d2",
+   "area": "e4d5a761b320",
+   "suporte": "66c3ceb33e35",
+   "controle": "c1cba29217e5"
   },
   "invocacao": {
    "dano": "5f648b5578e1",
    "defesa": "cbbe04de7219",
-   "saves": "9d3c3e814b0c",
-   "area": "12fb0abbb451",
-   "suporte": "9a8e3b2be428",
-   "controle": "1c0fe49dd74a"
+   "saves": "456ba69fe1d2",
+   "area": "d8fc44e2651d",
+   "suporte": "66c3ceb33e35",
+   "controle": "0a21424814f3"
   },
   "principal+forma": {
    "dano": "7db771771dac",
    "defesa": "6dfc3e7ee123",
-   "saves": "8a204dab6b7d",
-   "area": "becfa2185946",
-   "suporte": "9a8e3b2be428",
-   "controle": "d071bbb8e5c2"
+   "saves": "2bc0726ed870",
+   "area": "6a0ac13ce777",
+   "suporte": "66c3ceb33e35",
+   "controle": "ee0658853275"
   },
   "controle+forma": {
    "dano": "83aa84bebca9",
    "defesa": "6dfc3e7ee123",
-   "saves": "8a204dab6b7d",
-   "area": "484997bcb71d",
-   "suporte": "9a8e3b2be428",
-   "controle": "b5f537eb327e"
+   "saves": "2bc0726ed870",
+   "area": "c64e6710f2aa",
+   "suporte": "66c3ceb33e35",
+   "controle": "cce4e6be1f80"
   },
   "controle-barato+forma": {
    "dano": "83aa84bebca9",
    "defesa": "6dfc3e7ee123",
-   "saves": "8a204dab6b7d",
-   "area": "484997bcb71d",
-   "suporte": "9a8e3b2be428",
-   "controle": "485915e8872b"
+   "saves": "2bc0726ed870",
+   "area": "c64e6710f2aa",
+   "suporte": "66c3ceb33e35",
+   "controle": "a4cd84d24a9d"
   },
   "area+forma": {
    "dano": "83aa84bebca9",
    "defesa": "6dfc3e7ee123",
-   "saves": "8a204dab6b7d",
-   "area": "adc60ea6da75",
-   "suporte": "9a8e3b2be428",
-   "controle": "3a19cda09299"
+   "saves": "2bc0726ed870",
+   "area": "3d2bd24ede77",
+   "suporte": "66c3ceb33e35",
+   "controle": "e2a6ed8f6d1b"
   },
   "invocacao+forma": {
    "dano": "5e14e3dd4143",
    "defesa": "6dfc3e7ee123",
-   "saves": "8a204dab6b7d",
-   "area": "f4386c063c6d",
-   "suporte": "9a8e3b2be428",
-   "controle": "e2291129f9a6"
+   "saves": "2bc0726ed870",
+   "area": "ec0f352fb35b",
+   "suporte": "66c3ceb33e35",
+   "controle": "c7a50660483f"
   },
   "area-barata": {
    "dano": "154e8960fc40",
    "defesa": "cbbe04de7219",
-   "saves": "9d3c3e814b0c",
-   "area": "f5a060900150",
-   "suporte": "9a8e3b2be428",
-   "controle": "6e0c7a1867d9"
+   "saves": "456ba69fe1d2",
+   "area": "e656c8cfdf9c",
+   "suporte": "66c3ceb33e35",
+   "controle": "c1cba29217e5"
   },
   "reacao-absorb-elements": {
    "dano": "8737e4d8e530",
    "defesa": "cbbe04de7219",
-   "saves": "b4195ffbf6e6",
-   "area": "95e35b714caa",
-   "suporte": "9a8e3b2be428",
-   "controle": "27dd3094afd8"
+   "saves": "0a20d9c6c647",
+   "area": "ba861a300614",
+   "suporte": "66c3ceb33e35",
+   "controle": "cddfd425fb2a"
   }
  }
 }

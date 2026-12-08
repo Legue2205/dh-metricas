@@ -4,7 +4,7 @@
  "grupo": "RPGBot",
  "nivel": 3,
  "build": "Paladin (Devotion) sem multiclasse, Astral Elf, Metamagic Adept 4, GWM 8; espadão, Blessed Warrior",
- "impressao": "901c5ac9be",
+ "impressao": "9f0f550243",
  "versao": "0.9.0",
  "modo": "completo",
  "linhas": {
@@ -658,6 +658,267 @@
     "forma": false
    }
   },
+  "bless+smite": {
+   "hipotese": "Bless no round 1 (ação) + 2 Divine Smites de 1º nos rounds 2–4",
+   "principal": [],
+   "dano": {
+    "dpr": {
+     "CA 11": 13.1,
+     "CA 12": 12.5,
+     "CA 15": 10.5,
+     "CA 16": 9.7,
+     "CA 18": 8.1,
+     "CA 20": 6.3,
+     "CA 22": 4.3,
+     "CA 24": 2.1,
+     "CA 25": 2.1
+    },
+    "nivel_eq": 2.4,
+    "rank": "D",
+    "perfil": "Equilibrado",
+    "nivel_bruta": 2.4,
+    "nivel_precisa": 2.4,
+    "medido": false,
+    "por_round": {
+     "CA 11": [
+      18.0,
+      17.6,
+      8.3,
+      8.3
+     ],
+     "CA 12": [
+      17.4,
+      16.9,
+      7.8,
+      7.8
+     ],
+     "CA 15": [
+      16.0,
+      13.8,
+      6.1,
+      6.1
+     ],
+     "CA 16": [
+      15.5,
+      12.4,
+      5.5,
+      5.5
+     ],
+     "CA 18": [
+      14.7,
+      9.1,
+      4.4,
+      4.4
+     ],
+     "CA 20": [
+      14.1,
+      4.7,
+      3.2,
+      3.2
+     ],
+     "CA 22": [
+      10.8,
+      2.1,
+      2.1,
+      2.1
+     ],
+     "CA 24": [
+      5.5,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "CA 25": [
+      5.5,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "defesa": {
+    "pv_efetivo": 31,
+    "ca": 16,
+    "blindagem": 1.88,
+    "durabilidade": 1.31,
+    "nivel_blindagem": 1.9,
+    "nivel_durabilidade": 1.9,
+    "nivel_eq": 1.9,
+    "rank": "D",
+    "perfil": "Equilibrado",
+    "reacoes_usadas": []
+   },
+   "saves": {
+    "resiliencia": {
+     "nivel_eq": 2.68,
+     "rank": "D",
+     "turnos_livres": [
+      3.68,
+      2.8,
+      2.62,
+      0.74,
+      0.92,
+      0.93,
+      0.88,
+      0.47,
+      0.2,
+      0.22
+     ]
+    },
+    "vontade": {
+     "nivel_eq": 1.68,
+     "rank": "D",
+     "turnos_livres": [
+      2.82,
+      1.17,
+      0.85,
+      0.95,
+      0.89,
+      0.64,
+      0.65,
+      0.42,
+      0.7,
+      0.34
+     ]
+    }
+   },
+   "area": {
+    "nivel_eq": 4.1,
+    "rank": "C",
+    "rounds": {
+     "1": 2.35,
+     "2": 3.81,
+     "3": 3.81,
+     "4": 4.13,
+     "5": 3.95,
+     "6": 3.95,
+     "7": 3.95,
+     "8": 5.15,
+     "9": 4.95,
+     "10": 4.95,
+     "11": 5.03,
+     "12": 5.03,
+     "13": 5.66,
+     "14": 5.66,
+     "15": 5.66,
+     "16": 5.66,
+     "17": 5.94,
+     "18": 5.94,
+     "19": 6.0,
+     "20": 5.9
+    },
+    "usos": 0,
+    "antigo": null,
+    "melhor": "dano de alvo único",
+    "areas": []
+   },
+   "suporte": {
+    "ofensivo": 6.06,
+    "defensivo": 0.92,
+    "total": 6.98,
+    "nivel_ofensivo": 3.0,
+    "nivel_defensivo": 0.7,
+    "nivel_eq": 2.4,
+    "rank": "D",
+    "perfil": "Amplificador",
+    "fonte_principal": "Bless",
+    "fontes": [
+     {
+      "nome": "Lay on Hands (levanta um caído; pool ÷ 4 lutas)",
+      "lado": "def",
+      "valor": 0.92
+     },
+     {
+      "nome": "Bless",
+      "lado": "of",
+      "valor": 6.06
+     }
+    ]
+   },
+   "orcamento": {
+    "reacao": [
+     {
+      "uso": "ataque de oportunidade",
+      "fracao": 0.5,
+      "eixos": [
+       "dano",
+       "controle"
+      ]
+     }
+    ],
+    "acao_bonus": [],
+    "concentracao": [
+     "bless"
+    ],
+    "reacao_livre": 0.5,
+    "espacos_por_eixo": {},
+    "outros": {}
+   },
+   "controle": {
+    "nivel_eq": 0.0,
+    "rank": "F",
+    "nivel_campo": 0.07,
+    "rank_campo": "F",
+    "nivel_controle": 0.0,
+    "nivel_atencao": 0.17,
+    "rank_atencao": "F",
+    "vidas_total": -0.039,
+    "vidas_campo": 0.019,
+    "vidas_atencao": 0.044,
+    "corpo": {
+     "T": 0.044,
+     "S": 0.123,
+     "P": -0.08,
+     "chave": "T0S+P-",
+     "perfil": "Redirecionador"
+    },
+    "nivel_corpo": 3.0,
+    "rank_corpo": "C-",
+    "corpo_busca": [
+     [
+      3,
+      0.044
+     ]
+    ],
+    "por_tipo": {
+     "Minions + minibosses": 0.0,
+     "Party de elite": 0.0,
+     "Horda + chefe": 0.0,
+     "Horda": 0.0,
+     "Dupla": 0.0,
+     "Chefe sozinho": 0.0
+    },
+    "negacao_por_fonte": {
+     "Minions + minibosses": {
+      "Corpo (ameaça)": 0.0111
+     },
+     "Party de elite": {
+      "Corpo (ameaça)": 0.0058
+     },
+     "Horda + chefe": {
+      "Corpo (ameaça)": 0.0066
+     },
+     "Horda": {
+      "Corpo (ameaça)": 0.0147
+     },
+     "Dupla": {
+      "Corpo (ameaça)": 0.0062
+     },
+     "Chefe sozinho": {
+      "Corpo (ameaça)": 0.0083
+     }
+    },
+    "nivel_absoluto": 0.0,
+    "rank_absoluto": "F"
+   },
+   "concentracao": {
+    "f": 0.723,
+    "p_save": 0.7,
+    "acertos": 0.8,
+    "grupo": "meio",
+    "forma": false
+   }
+  },
   "arma-sagrada": {
    "hipotese": "Sacred Weapon (ação no round 1: +Car no acerto a luta toda)",
    "principal": [],
@@ -1097,7 +1358,7 @@
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
@@ -1218,29 +1479,27 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "smite-1",
+     "linha": "bless+smite",
      "categoria": "p",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 2
+       "1": 3
       }
      }
     }
    ],
    "sobra": {
-    "espacos": {
-     "1": 1
-    },
+    "espacos": {},
     "canal": 1
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 3.0,
-     "rank": "C-",
+     "nivel_eq": 2.1,
+     "rank": "D",
      "por_categoria": {
-      "p": 3.0
+      "p": 2.1
      }
     },
     "defesa": {
@@ -1282,14 +1541,14 @@
      "nivel_eq": 4.2,
      "rank": "C",
      "por_categoria": {
-      "p": 4.2
+      "p": 3.7
      }
     },
     "suporte": {
-     "nivel_eq": 0.2,
-     "rank": "F",
+     "nivel_eq": 1.8,
+     "rank": "D",
      "por_categoria": {
-      "p": 0.2
+      "p": 1.8
      }
     }
    }
@@ -1432,26 +1691,24 @@
      }
     },
     {
-     "linha": "bless",
+     "linha": "arma-sagrada",
      "categoria": "np",
      "peso": 1,
      "nota": "",
      "gasto": {
-      "espacos": {
-       "1": 1
-      }
+      "espacos": {},
+      "canal": 1
      }
     },
     {
-     "linha": "arma-sagrada+smite",
+     "linha": "bless+smite",
      "categoria": "p",
      "peso": 2,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 2
-      },
-      "canal": 1
+       "1": 3
+      }
      }
     }
    ],
@@ -1460,11 +1717,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 1.8,
+     "nivel_eq": 1.5,
      "rank": "D",
      "por_categoria": {
-      "np": 1.2,
-      "p": 2.0
+      "np": 1.3,
+      "p": 1.7
      }
     },
     "defesa": {
@@ -1511,16 +1768,16 @@
      "nivel_eq": 4.2,
      "rank": "C",
      "por_categoria": {
-      "np": 2.5,
-      "p": 3.5
+      "np": 2.8,
+      "p": 3.2
      }
     },
     "suporte": {
-     "nivel_eq": 0.5,
-     "rank": "F",
+     "nivel_eq": 0.7,
+     "rank": "E",
      "por_categoria": {
-      "np": 1.0,
-      "p": 0.2
+      "np": 0.2,
+      "p": 1.0
      }
     }
    }
@@ -1758,7 +2015,7 @@
    }
   }
  },
- "segundos": 0.7,
+ "segundos": 4.4,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -2242,8 +2499,17 @@
    "save_critico": 0.07,
    "counterspell": 0.03
   },
+  "suporte.padroes.portent_fracao_controle": 0.5,
+  "suporte.padroes.portent_mix": {
+   "acerto": 0.35,
+   "ca": 0.35,
+   "save_critico": 0.3
+  },
+  "suporte.padroes.portent_vira": 0.5,
   "suporte.padroes.resgate_p_evento": 0.2,
   "suporte.padroes.resgate_p_save": 0.45,
+  "suporte.padroes.ward_projetado_fracao": 0.5,
+  "suporte.padroes.ward_projetado_reacao": 0.25,
   "concentracao.acertos_por_round": {
    "front": 1.5,
    "meio": 0.8,
@@ -2264,46 +2530,54 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "a97216e95e7d",
+  "_planos": "67279c03ac0f",
   "principal": {
    "dano": "961d7af0e510",
    "defesa": "6d56796829cf",
-   "saves": "c3db2dd09b5f",
-   "area": "17c9b76d664a",
-   "suporte": "8e51bb418f29",
-   "controle": "1469ee80a3b6"
+   "saves": "aae81a89a730",
+   "area": "42d0c9dd08f5",
+   "suporte": "a92513cc1d59",
+   "controle": "d4a43a12edc5"
   },
   "smite-1": {
    "dano": "59f09141ac59",
    "defesa": "6d56796829cf",
-   "saves": "c3db2dd09b5f",
-   "area": "29525a5f5421",
-   "suporte": "8e51bb418f29",
-   "controle": "06c27cdfc61f"
+   "saves": "aae81a89a730",
+   "area": "b23f1676f10c",
+   "suporte": "a92513cc1d59",
+   "controle": "47a08bc892d9"
   },
   "bless": {
    "dano": "e8131255c495",
    "defesa": "6d56796829cf",
-   "saves": "c3db2dd09b5f",
-   "area": "f11c0c58d535",
-   "suporte": "9832397e4c78",
-   "controle": "68bb91174a53"
+   "saves": "aae81a89a730",
+   "area": "6f1541fadbea",
+   "suporte": "590445e4ce43",
+   "controle": "71ad2a1b7921"
+  },
+  "bless+smite": {
+   "dano": "d5b695771622",
+   "defesa": "6d56796829cf",
+   "saves": "aae81a89a730",
+   "area": "938f70621764",
+   "suporte": "590445e4ce43",
+   "controle": "a7d331e6671a"
   },
   "arma-sagrada": {
    "dano": "b0eafab4536b",
    "defesa": "6d56796829cf",
-   "saves": "c3db2dd09b5f",
-   "area": "e4b5d897d1af",
-   "suporte": "8e51bb418f29",
-   "controle": "8c7250c83430"
+   "saves": "aae81a89a730",
+   "area": "5d30a68b7cd9",
+   "suporte": "a92513cc1d59",
+   "controle": "aa5002881bf9"
   },
   "arma-sagrada+smite": {
    "dano": "dd231f95cdca",
    "defesa": "6d56796829cf",
-   "saves": "c3db2dd09b5f",
-   "area": "5e0b38f92216",
-   "suporte": "8e51bb418f29",
-   "controle": "37ab4c942849"
+   "saves": "aae81a89a730",
+   "area": "1d5a05c2df1c",
+   "suporte": "a92513cc1d59",
+   "controle": "7d4196ff694e"
   }
  }
 }

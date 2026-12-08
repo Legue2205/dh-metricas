@@ -1014,13 +1014,6 @@
     },
     "nivel_absoluto": 1.27,
     "rank_absoluto": "D"
-   },
-   "concentracao": {
-    "f": 0.784,
-    "p_save": 0.65,
-    "acertos": 0.5,
-    "grupo": "tras",
-    "forma": false
    }
   },
   "combo": {
@@ -1633,13 +1626,6 @@
     },
     "nivel_absoluto": 6.25,
     "rank_absoluto": "B-"
-   },
-   "concentracao": {
-    "f": 0.784,
-    "p_save": 0.65,
-    "acertos": 0.5,
-    "grupo": "tras",
-    "forma": false
    }
   },
   "area-barata": {
@@ -1848,13 +1834,6 @@
     },
     "nivel_absoluto": 1.27,
     "rank_absoluto": "D"
-   },
-   "concentracao": {
-    "f": 0.784,
-    "p_save": 0.65,
-    "acertos": 0.5,
-    "grupo": "tras",
-    "forma": false
    }
   },
   "reacao-counterspell": {
@@ -2035,13 +2014,6 @@
     },
     "nivel_absoluto": 0.34,
     "rank_absoluto": "F"
-   },
-   "concentracao": {
-    "f": 0.784,
-    "p_save": 0.65,
-    "acertos": 0.5,
-    "grupo": "tras",
-    "forma": false
    }
   },
   "reacao-absorb-elements": {
@@ -2222,48 +2194,14 @@
     },
     "nivel_absoluto": 0.34,
     "rank_absoluto": "F"
-   },
-   "concentracao": {
-    "f": 0.784,
-    "p_save": 0.65,
-    "acertos": 0.5,
-    "grupo": "tras",
-    "forma": false
    }
   }
  },
- "impressao_planos": "c8414c95-862d2eaf",
+ "impressao_planos": "c8414c95-e82a3e69",
  "planos": {
   "padrao": {
    "hypercharged": 1,
    "combates": [
-    {
-     "linha": "controle-3",
-     "categoria": "np",
-     "peso": 1,
-     "nota": "",
-     "gasto": {
-      "espacos": {
-       "1": 1,
-       "3": 1
-      }
-     }
-    },
-    {
-     "linha": "controle",
-     "categoria": "p",
-     "peso": 2,
-     "nota": "",
-     "gasto": {
-      "espacos": {
-       "1": 2,
-       "4": 1
-      }
-     },
-     "extras": [
-      "olhar"
-     ]
-    },
     {
      "linha": "controle-3",
      "categoria": "np",
@@ -2291,6 +2229,33 @@
      "extras": [
       "olhar"
      ]
+    },
+    {
+     "linha": "olhar",
+     "categoria": "np",
+     "peso": 1,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 1
+      }
+     }
+    },
+    {
+     "linha": "combo",
+     "categoria": "p",
+     "peso": 2,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 2,
+       "3": 1,
+       "4": 1
+      }
+     },
+     "extras": [
+      "olhar"
+     ]
     }
    ],
    "sobra": {
@@ -2298,11 +2263,11 @@
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 0.9,
+     "nivel_eq": 0.6,
      "rank": "E",
      "por_categoria": {
-      "np": 1.0,
-      "p": 0.8
+      "np": 0.5,
+      "p": 0.7
      }
     },
     "defesa": {
@@ -2330,27 +2295,27 @@
      }
     },
     "campo": {
-     "nivel_eq": 8.6,
-     "rank": "B+",
-     "por_categoria": {
-      "np": 5.6,
-      "p": 10.3
-     }
-    },
-    "corpo": {
-     "nivel_eq": 6.3,
-     "rank": "B-",
-     "por_categoria": {
-      "np": 4.4,
-      "p": 7.3
-     }
-    },
-    "area": {
      "nivel_eq": 9.2,
      "rank": "B+",
      "por_categoria": {
-      "np": 2.7,
-      "p": 4.8
+      "np": 5.9,
+      "p": 11.8
+     }
+    },
+    "corpo": {
+     "nivel_eq": 6.9,
+     "rank": "B-",
+     "por_categoria": {
+      "np": 5.7,
+      "p": 7.5
+     }
+    },
+    "area": {
+     "nivel_eq": 10.9,
+     "rank": "A-",
+     "por_categoria": {
+      "np": 1.6,
+      "p": 6.9
      }
     }
    }
@@ -2413,10 +2378,10 @@
      }
     },
     "campo": {
-     "nivel_eq": 10.0,
-     "rank": "A-",
+     "nivel_eq": 12.0,
+     "rank": "A",
      "por_categoria": {
-      "p": 10.3
+      "p": 11.8
      }
     },
     "corpo": {
@@ -2427,8 +2392,8 @@
      }
     },
     "area": {
-     "nivel_eq": 9.2,
-     "rank": "B+",
+     "nivel_eq": 10.9,
+     "rank": "A-",
      "por_categoria": {
       "p": 6.9
      }
@@ -2542,8 +2507,8 @@
      }
     },
     "area": {
-     "nivel_eq": 9.2,
-     "rank": "B+",
+     "nivel_eq": 10.9,
+     "rank": "A-",
      "por_categoria": {
       "np": 2.8,
       "p": 4.2
@@ -2555,78 +2520,81 @@
    "hypercharged": 1,
    "combates": [
     {
-     "linha": "controle-3",
+     "linha": "olhar",
      "categoria": "np",
      "peso": 1,
      "nota": "",
      "gasto": {
       "espacos": {
-       "1": 1,
-       "3": 1
-      }
-     }
-    },
-    {
-     "linha": "controle",
-     "categoria": "p",
-     "peso": 2,
-     "nota": "",
-     "gasto": {
-      "espacos": {
        "1": 2,
-       "4": 1
+       "3": 1
       }
      },
      "extras": [
-      "olhar"
+      "controle-3"
      ]
     },
     {
-     "linha": "controle-3",
-     "categoria": "np",
-     "peso": 1,
-     "nota": "",
-     "gasto": {
-      "espacos": {
-       "1": 1,
-       "3": 1
-      }
-     }
-    },
-    {
-     "linha": "combo",
+     "linha": "olhar",
      "categoria": "p",
      "peso": 2,
      "nota": "",
      "gasto": {
       "espacos": {
        "1": 2,
-       "3": 1,
        "4": 1
       }
      },
      "extras": [
-      "olhar"
+      "controle"
+     ]
+    },
+    {
+     "linha": "olhar",
+     "categoria": "np",
+     "peso": 1,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 1
+      }
+     }
+    },
+    {
+     "linha": "olhar",
+     "categoria": "p",
+     "peso": 2,
+     "nota": "",
+     "gasto": {
+      "espacos": {
+       "1": 2,
+       "4": 1
+      }
+     },
+     "extras": [
+      "controle"
      ]
     }
    ],
    "sobra": {
-    "espacos": {}
+    "espacos": {
+     "3": 1
+    }
    },
    "eixos": {
     "dano": {
-     "nivel_eq": 0.9,
-     "rank": "E",
+     "nivel_eq": 0.0,
+     "rank": "F",
      "por_categoria": {
-      "np": 1.0,
-      "p": 0.8
+      "np": 0.0,
+      "p": 0.0
      }
     },
     "defesa": {
-     "nivel_eq": 3.5,
+     "nivel_eq": 3.6,
      "rank": "C-",
      "por_categoria": {
-      "np": 3.1,
+      "np": 3.4,
       "p": 3.7
      }
     },
@@ -2647,27 +2615,27 @@
      }
     },
     "campo": {
-     "nivel_eq": 8.6,
-     "rank": "B+",
+     "nivel_eq": 10.3,
+     "rank": "A-",
      "por_categoria": {
-      "np": 5.6,
-      "p": 10.3
+      "np": 9.0,
+      "p": 11.8
      }
     },
     "corpo": {
-     "nivel_eq": 6.3,
-     "rank": "B-",
+     "nivel_eq": 7.1,
+     "rank": "B",
      "por_categoria": {
-      "np": 4.4,
-      "p": 7.3
+      "np": 7.1,
+      "p": 7.1
      }
     },
     "area": {
-     "nivel_eq": 9.2,
-     "rank": "B+",
+     "nivel_eq": 10.9,
+     "rank": "A-",
      "por_categoria": {
-      "np": 2.7,
-      "p": 4.8
+      "np": 0.4,
+      "p": 0.4
      }
     }
    }
@@ -2777,11 +2745,11 @@
      }
     },
     "area": {
-     "nivel_eq": 9.2,
-     "rank": "B+",
+     "nivel_eq": 10.9,
+     "rank": "A-",
      "por_categoria": {
-      "np": 6.9,
-      "p": 8.0
+      "np": 8.0,
+      "p": 9.4
      }
     }
    }
@@ -2895,8 +2863,8 @@
      }
     },
     "area": {
-     "nivel_eq": 9.2,
-     "rank": "B+",
+     "nivel_eq": 10.9,
+     "rank": "A-",
      "por_categoria": {
       "np": 2.7,
       "p": 6.9
@@ -2905,7 +2873,7 @@
    }
   }
  },
- "segundos": 7.1,
+ "segundos": 16.1,
  "premissas": {
   "area.alvos_referencia_por_circulo": [
    2,
@@ -3411,83 +3379,83 @@
   "moeda.tempo_area": 0.75
  },
  "impressoes": {
-  "_planos": "39d6aad4c9f0",
+  "_planos": "69a754962b5b",
   "principal": {
    "dano": "5dc584a0bcdf",
    "defesa": "ac6b8293e37c",
-   "saves": "5d8fb1e96b98",
-   "area": "932b8e46af4a",
-   "controle": "9d2512ab4593"
+   "saves": "2a44fe79e4c3",
+   "area": "8da7eddda148",
+   "controle": "d2b43df07f0f"
   },
   "controle": {
    "dano": "472fdf5a6ebd",
    "defesa": "60f6b70e9de5",
-   "saves": "835e80b6a364",
-   "area": "c8a348577848",
-   "controle": "6db0c7cbf55b"
+   "saves": "8f5043fae655",
+   "area": "13f0a6cea2db",
+   "controle": "4b2d91e1e833"
   },
   "controle-barato": {
    "dano": "472fdf5a6ebd",
    "defesa": "60f6b70e9de5",
-   "saves": "835e80b6a364",
-   "area": "c8a348577848",
-   "controle": "de3671a639a9"
+   "saves": "8f5043fae655",
+   "area": "13f0a6cea2db",
+   "controle": "f785e0251254"
   },
   "controle-3": {
    "dano": "472fdf5a6ebd",
    "defesa": "60f6b70e9de5",
-   "saves": "835e80b6a364",
-   "area": "c8a348577848",
-   "controle": "8afc2ae3255e"
+   "saves": "8f5043fae655",
+   "area": "13f0a6cea2db",
+   "controle": "47c81c421801"
   },
   "area": {
    "dano": "4040b23904c9",
    "defesa": "60f6b70e9de5",
-   "saves": "835e80b6a364",
-   "area": "8f8cf7f6e9ef",
-   "controle": "10056cf97f94"
+   "saves": "8f5043fae655",
+   "area": "f308fa155c78",
+   "controle": "baa8ff824931"
   },
   "combo": {
    "dano": "4040b23904c9",
    "defesa": "60f6b70e9de5",
-   "saves": "835e80b6a364",
-   "area": "8c54f619209e",
-   "controle": "d210506f333a"
+   "saves": "8f5043fae655",
+   "area": "3202b458b962",
+   "controle": "64e390c7332c"
   },
   "invocacao": {
    "dano": "b325f979f635",
    "defesa": "60f6b70e9de5",
-   "saves": "835e80b6a364",
-   "area": "03187036166e",
-   "controle": "c332aabeb999"
+   "saves": "8f5043fae655",
+   "area": "815b54dce345",
+   "controle": "09c3581fcd21"
   },
   "olhar": {
    "dano": "319239bee619",
    "defesa": "60f6b70e9de5",
-   "saves": "835e80b6a364",
-   "area": "763540637325",
-   "controle": "3526ab61f712"
+   "saves": "8f5043fae655",
+   "area": "403221594264",
+   "controle": "922f1002ab5a"
   },
   "area-barata": {
    "dano": "4040b23904c9",
    "defesa": "60f6b70e9de5",
-   "saves": "835e80b6a364",
-   "area": "8c54f619209e",
-   "controle": "10056cf97f94"
+   "saves": "8f5043fae655",
+   "area": "3202b458b962",
+   "controle": "baa8ff824931"
   },
   "reacao-counterspell": {
    "dano": "5dc584a0bcdf",
    "defesa": "ac6b8293e37c",
-   "saves": "8d75e6db0da2",
-   "area": "932b8e46af4a",
-   "controle": "9d2512ab4593"
+   "saves": "974b52830760",
+   "area": "8da7eddda148",
+   "controle": "d2b43df07f0f"
   },
   "reacao-absorb-elements": {
    "dano": "5dc584a0bcdf",
    "defesa": "ac6b8293e37c",
-   "saves": "1eeb0e807730",
-   "area": "932b8e46af4a",
-   "controle": "9d2512ab4593"
+   "saves": "ab677c9ca329",
+   "area": "8da7eddda148",
+   "controle": "d2b43df07f0f"
   }
  }
 }

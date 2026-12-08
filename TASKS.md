@@ -1057,3 +1057,21 @@ Counterspell genérico e lotes do G1b.
   não faça sentido — levar ao usuário). Melhores: Wizard 0,64, Bard 0,68 (nv7), Paladin 0,47; piores: Barbarian,
   Warlock, Druid perto de 0.
 - Fluxo de NPC: `prompts/npc-rapido.md`.
+
+## 8/12 — merge da sprint paralela (B, C, D) e medição conjunta
+- Merge na main de `sprint/b-dano`, `sprint/c-mecanicas` e `sprint/d-regressoes-defm` (o pacote A, plano e corpo,
+  nunca chegou ao GitHub: ficou por fazer). Um conflito em `chassi_wizard.py` (Bladesinging): ficou o modelo da C
+  (Bladesong em todas as linhas via `patches_linhas`) com as tags `concentracao` da B (Haste, Tenser's).
+  Testes: 159 ok; `test_site_navegador` falha igual na main (só local, não roda no CI). CI com tudo recalculado: ok.
+- Gates (sem holdout), nv7 / nv11, antes (27/11) → depois:
+  - G1 dano τ pista 0,36 / 0,38 → **0,43 / 0,39** (alvo 0,50). Warlock caiu para 0,00 / −0,36 (pêndulo do pacote A).
+  - G1 deff 0,60 / 0,58 · controle 0,66 / 0,59 · suporte 0,38 / 0,33 (alvo 0,45; Bard −0,82 no nv7).
+  - G2 área agrupada 0,58 / 0,58 ✓ · corpo 0,10 / 0,21 (alvo 0,35).
+  - G1b passa (18/4/1 de 23).
+  - G3: passa deff (7 e 11) e controle (11); nenhum "fraco" no topo de nenhum eixo; o fundo segue falhando.
+  - **G4 piorou:** valor P3 0,32 / 0,21 → **0,27 / 0,17**, agora abaixo da média dos eixos no nv7 (0,33). Barbarian,
+    Warlock, Druid e Fighter (nv11) perto de 0 ou negativos.
+- Pendências das sprints para o usuário: (D) valor de queimar Resistência Lendária e ki por luta do Monk; repertório
+  mental só com magias (sem Frightful Presence etc., Paladin atrás dos Druids); (B) discordâncias "por nada consigo
+  separar" (Long Death × Open Hand, Scribes, Fiend = área, Fathomless > Genie); (C) premissas novas do suporte
+  (Portent, Projected Ward) sem HIPOTESES.md regenerado.

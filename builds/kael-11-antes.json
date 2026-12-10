@@ -1,0 +1,152 @@
+{
+ "id": "kael-11-antes",
+ "nome": "Kael (antes)",
+ "grupo": "Party",
+ "nivel": 11,
+ "build": "Way of the Blood Monk 11 (homebrew, regra antiga), Des 20",
+ "descricao": {
+  "resumo": "Regra antiga: cura Sab+2 a cada acerto na moeda, até a vida cheia; Flurry de 2 golpes. Combo até 3.",
+  "build": "Way of the Blood Monk 11 (homebrew, regra antiga), Des 20. Números do simulador kael_nv11.py (luta de 4 rounds, sem a cláusula do combo).",
+  "itens": "Bordão +2 (arma de monge).",
+  "estrategia": "Mesma abordagem em todo combate: ativa a moeda, 2 golpes de bordão + Flurry, subindo o combo; Stunning Strike no 1º acerto contra o alvo mais perigoso. Quase não gasta recurso diário.",
+  "dano": {
+   "texto": "2 bordões + 2 desarmados (Flurry) por turno. O combo sobe 1 por turno (até 3 na moeda): penalidade no acerto em troca de crítico 19–20 e dado extra.",
+   "vantagem": "Nenhuma própria; rende muito com vantagem externa",
+   "tipo": "Concussão"
+  },
+  "defesa": {
+   "texto": "CA 18 sem armadura, 91 PV. Cura própria ≈ custos das técnicas (saldo -0.0/round)."
+  },
+  "controle": {
+   "texto": "Heavy Blood na moeda: atordoa até o fim do próximo turno, CD 15 (Con), 1 por turno, só depois do combo no máximo.",
+   "favorita": "Heavy Blood",
+   "corpo": "Striker de linha de frente: só aguenta o que vem nele, não protege a backline.",
+   "posicao": "Striker corpo a corpo"
+  },
+  "suporte": {
+   "texto": "Cada atordoamento dá vantagem aos aliados contra o alvo."
+  }
+ },
+ "corpo": {
+  "ca": 18,
+  "pv": 91,
+  "pv_real": 91,
+  "nota_pv": "pv = 91 + saldo de cura menos custos em 4 rounds",
+  "saves": {
+   "sv": {
+    "for": 3,
+    "des": 9,
+    "con": 3,
+    "int": 1,
+    "sab": 3,
+    "car": -1
+   },
+   "pv": 91,
+   "evasion": true,
+   "stillness": true
+  }
+ },
+ "linhas": [
+  {
+   "id": "principal",
+   "principal": true,
+   "hipotese": "Moeda: 2 bordões + Flurry todo turno, combo subindo até 3; sem Heavy Blood",
+   "dano": {
+    "medido": [
+     49.1,
+     46.7,
+     39.0,
+     36.2,
+     30.7,
+     25.5,
+     20.3,
+     15.5,
+     13.0
+    ],
+    "fonte": "simulador kael_nv11.py"
+   },
+   "defesa": {
+    "pv_efetivo": 91
+   },
+   "controle": {
+    "atencao": {
+     "papel": "striker",
+     "soft": 0.15,
+     "dpr": 30.7
+    },
+    "fontes": [
+     {
+      "tipo": "ameaca",
+      "nome": "Corpo (ameaça)"
+     }
+    ]
+   },
+   "saves": {
+    "cura_round": 0,
+    "ataques": 4
+   }
+  },
+  {
+   "id": "heavy-blood",
+   "herda": "principal",
+   "custo": "gratuita",
+   "hipotese": "Igual à principal, mas com Heavy Blood (atordoar) depois do combo no máximo",
+   "controle": {
+    "atencao": {
+     "papel": "striker",
+     "soft": 0.15,
+     "dpr": 30.7
+    },
+    "fontes": [
+     {
+      "tipo": "ataque_com_save",
+      "nome": "Heavy Blood (moeda)",
+      "bonus": [
+       11,
+       11,
+       9,
+       9
+      ],
+      "cd": 15,
+      "save": "Con",
+      "penalidade_por_round": 1
+     },
+     {
+      "tipo": "ameaca",
+      "nome": "Corpo (ameaça)"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": {
+  "padrao": {
+   "combates": [
+    "principal",
+    "principal",
+    "principal",
+    "principal"
+   ],
+   "descricao": "Mesma abordagem em todo combate (moeda)."
+  },
+  "combate_unico": {
+   "combates": [
+    "principal"
+   ],
+   "descricao": "Mesma abordagem em todo combate (moeda)."
+  },
+  "dia_longo": {
+   "combates": [
+    "principal",
+    "principal",
+    "principal",
+    "principal",
+    "principal",
+    "principal",
+    "principal",
+    "principal"
+   ],
+   "descricao": "Mesma abordagem em todo combate (moeda)."
+  }
+ }
+}
